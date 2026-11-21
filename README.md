@@ -2,6 +2,8 @@
 
 # Lux CLI
 
+[![Open in Hanzo](https://hanzo.app/badges/open-in-hanzo.svg)](https://hanzo.app/dev/open?repo=github.com/luxfi/cli&ref=main&action=open) [![Edit with Hanzo](https://hanzo.app/badges/edit-with-hanzo.svg)](https://hanzo.app/dev/open?repo=github.com/luxfi/cli&ref=main&action=edit) [![Deploy with Hanzo](https://hanzo.app/badges/deploy-with-hanzo.svg)](https://hanzo.app/dev/open?repo=github.com/luxfi/cli&ref=main&action=deploy)
+
 Lux CLI is a command line tool that gives developers access to everything Lux. This release specializes in helping developers develop and test L2 chains.
 
 ## Installation
