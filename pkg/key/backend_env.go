@@ -12,8 +12,8 @@ import (
 	"os"
 	"strings"
 
-	"github.com/luxfi/crypto/secp256k1"
-	"github.com/luxfi/light"
+	"lux.network/crypto/secp256k1"
+	"lux.network/light"
 )
 
 // Environment variable names for key loading. Brand prefix dropped — these
@@ -48,7 +48,7 @@ const (
 	EnvLightMnemonic = "LIGHT_MNEMONIC"
 
 	// LightMnemonic is the default mnemonic for local development networks.
-	// Intentionally public. Single source of truth: github.com/luxfi/light.Mnemonic
+	// Intentionally public. Single source of truth: lux.network/light.Mnemonic
 	// — this is a backward-compat re-export; do not re-declare the literal here.
 	LightMnemonic = light.Mnemonic
 )

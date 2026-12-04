@@ -6,11 +6,11 @@ package vm
 import (
 	"math/big"
 
-	"github.com/luxfi/cli/pkg/application"
-	"github.com/luxfi/cli/pkg/statemachine"
-	"github.com/luxfi/crypto"
-	"github.com/luxfi/geth/common"
-	"github.com/luxfi/geth/core/types"
+	"lux.network/cli/pkg/application"
+	"lux.network/cli/pkg/statemachine"
+	"lux.network/crypto"
+	"lux.network/geth/common"
+	"lux.network/geth/core/types"
 )
 
 const (

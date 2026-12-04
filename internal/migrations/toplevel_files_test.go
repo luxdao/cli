@@ -10,13 +10,13 @@ import (
 	"path/filepath"
 	"testing"
 
-	"github.com/luxfi/cli/pkg/application"
-	"github.com/luxfi/cli/pkg/config"
-	"github.com/luxfi/cli/pkg/prompts"
-	"github.com/luxfi/cli/pkg/ux"
-	"github.com/luxfi/constants"
-	luxlog "github.com/luxfi/log"
-	"github.com/luxfi/sdk/models"
+	"lux.network/cli/pkg/application"
+	"lux.network/cli/pkg/config"
+	"lux.network/cli/pkg/prompts"
+	"lux.network/cli/pkg/ux"
+	"lux.network/constants"
+	luxlog "lux.network/log"
+	"lux.network/sdk/models"
 	"github.com/stretchr/testify/require"
 )
 

@@ -21,13 +21,13 @@ func TestGetGithubOrg(t *testing.T) {
 	tests := []test{
 		{
 			name:        "Success",
-			url:         "https://github.com/luxfi/plugins-core.git",
+			url:         "https://github.com/luxdao/plugins-core.git",
 			expectedOrg: "luxfi",
 			expectedErr: false,
 		},
 		{
 			name:        "Success",
-			url:         "https://github.com/luxfi/plugins-core",
+			url:         "https://github.com/luxdao/plugins-core",
 			expectedOrg: "luxfi",
 			expectedErr: false,
 		},
@@ -72,13 +72,13 @@ func TestGetGithubRepo(t *testing.T) {
 	tests := []test{
 		{
 			name:         "Success",
-			url:          "https://github.com/luxfi/plugins-core.git",
+			url:          "https://github.com/luxdao/plugins-core.git",
 			expectedRepo: "plugins-core",
 			expectedErr:  false,
 		},
 		{
 			name:         "Success",
-			url:          "https://github.com/luxfi/plugins-core",
+			url:          "https://github.com/luxdao/plugins-core",
 			expectedRepo: "plugins-core",
 			expectedErr:  false,
 		},
@@ -123,14 +123,14 @@ func TestGetAlias(t *testing.T) {
 	tests := []test{
 		{
 			name:          "Success",
-			url:           "https://github.com/luxfi/plugins-core.git",
-			expectedAlias: "luxfi/plugins-core",
+			url:           "https://github.com/luxdao/plugins-core.git",
+			expectedAlias: "lux.network/plugins-core",
 			expectedErr:   false,
 		},
 		{
 			name:          "Success",
-			url:           "https://github.com/luxfi/plugins-core",
-			expectedAlias: "luxfi/plugins-core",
+			url:           "https://github.com/luxdao/plugins-core",
+			expectedAlias: "lux.network/plugins-core",
 			expectedErr:   false,
 		},
 		{
@@ -166,8 +166,8 @@ func TestGetAlias(t *testing.T) {
 func TestSplitKey(t *testing.T) {
 	require := require.New(t)
 
-	key := "luxfi/plugins-core:wagmi"
-	expectedAlias := "luxfi/plugins-core"
+	key := "lux.network/plugins-core:wagmi"
+	expectedAlias := "lux.network/plugins-core"
 	expectedChain := "wagmi"
 
 	alias, chain, err := splitKey(key)
@@ -179,7 +179,7 @@ func TestSplitKey(t *testing.T) {
 func TestSplitKey_Errpr(t *testing.T) {
 	require := require.New(t)
 
-	key := "luxfi/plugins-core_wagmi"
+	key := "lux.network/plugins-core_wagmi"
 
 	_, _, err := splitKey(key)
 	require.ErrorContains(err, "invalid chain key:")

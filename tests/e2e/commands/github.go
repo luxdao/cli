@@ -10,7 +10,7 @@ import (
 	"github.com/onsi/gomega"
 )
 
-const luxdReleaseURL = "https://api.github.com/repos/luxfi/luxd/releases/latest"
+const luxdReleaseURL = "https://api.github.com/repos/luxdao/luxd/releases/latest"
 
 func GetLatestLuxdVersionFromGithub() string {
 	response, err := http.Get(luxdReleaseURL)

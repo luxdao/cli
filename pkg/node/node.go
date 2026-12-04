@@ -4,10 +4,10 @@
 package node
 
 import (
-	"github.com/luxfi/cli/pkg/ansible"
-	"github.com/luxfi/cli/pkg/application"
-	"github.com/luxfi/cli/pkg/utils"
-	"github.com/luxfi/sdk/models"
+	"lux.network/cli/pkg/ansible"
+	"lux.network/cli/pkg/application"
+	"lux.network/cli/pkg/utils"
+	"lux.network/sdk/models"
 )
 
 func GetHostWithCloudID(app *application.Lux, clusterName string, cloudID string) (*models.Host, error) {

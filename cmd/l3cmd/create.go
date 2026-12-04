@@ -9,9 +9,9 @@ import (
 	"os"
 	"path/filepath"
 
-	"github.com/luxfi/cli/pkg/prompts"
-	"github.com/luxfi/cli/pkg/ux"
-	"github.com/luxfi/sdk/models"
+	"lux.network/cli/pkg/prompts"
+	"lux.network/cli/pkg/ux"
+	"lux.network/sdk/models"
 	"github.com/spf13/cobra"
 )
 

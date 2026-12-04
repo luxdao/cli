@@ -3,7 +3,7 @@
 
 package binutils
 
-import "github.com/luxfi/cli/pkg/application"
+import "lux.network/cli/pkg/application"
 
 // SetupCustomBin returns the path for a custom VM binary.
 func SetupCustomBin(app *application.Lux, chainName string) string {

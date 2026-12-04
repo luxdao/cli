@@ -12,10 +12,10 @@ import (
 	"strings"
 	"time"
 
-	"github.com/luxfi/cli/pkg/cobrautils"
-	"github.com/luxfi/cli/pkg/key"
-	"github.com/luxfi/cli/pkg/ux"
-	"github.com/luxfi/crypto/ring"
+	"lux.network/cli/pkg/cobrautils"
+	"lux.network/cli/pkg/key"
+	"lux.network/cli/pkg/ux"
+	"lux.network/crypto/ring"
 	"github.com/spf13/cobra"
 )
 

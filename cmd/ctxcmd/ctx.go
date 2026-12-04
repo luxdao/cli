@@ -5,7 +5,7 @@ package ctxcmd
 import (
 	"fmt"
 
-	"github.com/luxfi/cli/pkg/network"
+	"lux.network/cli/pkg/network"
 	"github.com/spf13/cobra"
 )
 

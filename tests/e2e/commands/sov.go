@@ -9,9 +9,9 @@ import (
 	"strconv"
 	"strings"
 
-	"github.com/luxfi/cli/pkg/route"
-	"github.com/luxfi/cli/tests/e2e/utils"
-	"github.com/luxfi/constants"
+	"lux.network/cli/pkg/route"
+	"lux.network/cli/tests/e2e/utils"
+	"lux.network/constants"
 	"github.com/onsi/gomega"
 )
 

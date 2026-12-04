@@ -10,8 +10,8 @@ import (
 	"os/exec"
 	"strings"
 
-	"github.com/luxfi/cli/pkg/utils"
-	"github.com/luxfi/cli/pkg/ux"
+	"lux.network/cli/pkg/utils"
+	"lux.network/cli/pkg/ux"
 )
 
 var (
@@ -41,7 +41,7 @@ func InstallFoundry() error {
 	downloadCmd := exec.Command( //nolint:gosec // G204: Running curl with known URL
 		"curl",
 		"-L",
-		fmt.Sprintf("https://raw.githubusercontent.com/luxfi/foundry/%s/foundryup/install", foundryVersion),
+		fmt.Sprintf("https://raw.githubusercontent.com/luxdao/foundry/%s/foundryup/install", foundryVersion),
 	)
 	cmdsEnv := append(os.Environ(), "XDG_CONFIG_HOME=")
 	installCmd := exec.Command("bash")

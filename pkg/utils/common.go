@@ -23,16 +23,16 @@ import (
 	"syscall"
 	"time"
 
-	"github.com/luxfi/constants"
-	"github.com/luxfi/evm/core"
-	"github.com/luxfi/ids"
-	luxlog "github.com/luxfi/log"
-	"github.com/luxfi/log/level"
-	"github.com/luxfi/math/set"
-	"github.com/luxfi/proto/p/txs"
-	sdkinfo "github.com/luxfi/sdk/info"
-	"github.com/luxfi/sdk/platformvm"
-	"github.com/luxfi/util"
+	"lux.network/constants"
+	"lux.network/evm/core"
+	"lux.network/ids"
+	luxlog "lux.network/log"
+	"lux.network/log/level"
+	"lux.network/math/set"
+	"lux.network/proto/p/txs"
+	sdkinfo "lux.network/sdk/info"
+	"lux.network/sdk/platformvm"
+	"lux.network/util"
 
 	"github.com/aws/aws-sdk-go-v2/service/ec2/types"
 	"golang.org/x/mod/semver"
@@ -306,8 +306,8 @@ func GetIndexInSlice[T comparable](list []T, element T) (int, error) {
 
 // GetRepoFromCommitURL takes a Git repository URL that contains commit ID and returns the cloneable
 // Git Repo URL (ends in .git) and the repo directory name
-// Example: https://github.com/luxfi/hypersdk/pull/772/commits/b88acfb370f5aeb83a000aece2d72f28154410a5
-// Should return https://github.com/luxfi/hypersdk
+// Example: https://github.com/luxdao/hypersdk/pull/772/commits/b88acfb370f5aeb83a000aece2d72f28154410a5
+// Should return https://github.com/luxdao/hypersdk
 func GetRepoFromCommitURL(gitRepoURL string) (string, string) {
 	splitURL := strings.Split(gitRepoURL, "/")
 	if len(splitURL) > 4 {
@@ -320,7 +320,7 @@ func GetRepoFromCommitURL(gitRepoURL string) (string, string) {
 }
 
 // GetGitCommit takes a Git repository URL that contains commit ID and returns the commit ID
-// Example: https://github.com/luxfi/hypersdk/pull/772/commits/b88acfb370f5aeb83a000aece2d72f28154410a5
+// Example: https://github.com/luxdao/hypersdk/pull/772/commits/b88acfb370f5aeb83a000aece2d72f28154410a5
 // Should return b88acfb370f5aeb83a000aece2d72f28154410a5
 func GetGitCommit(gitRepoURL string) string {
 	if strings.Contains(gitRepoURL, "/commit") {

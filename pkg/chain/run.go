@@ -9,7 +9,7 @@ import (
 	"path/filepath"
 	"time"
 
-	"github.com/luxfi/cli/pkg/application"
+	"lux.network/cli/pkg/application"
 )
 
 // RunManager manages network run directories with stable symlinks

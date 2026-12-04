@@ -6,9 +6,9 @@ package vm
 import (
 	"os"
 
-	"github.com/luxfi/cli/pkg/application"
-	"github.com/luxfi/cli/pkg/ux"
-	"github.com/luxfi/sdk/models"
+	"lux.network/cli/pkg/application"
+	"lux.network/cli/pkg/ux"
+	"lux.network/sdk/models"
 )
 
 func CreateCustomChainConfig(app *application.Lux, chainName string, genesisPath, vmPath string) ([]byte, *models.Sidecar, error) {

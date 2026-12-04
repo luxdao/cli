@@ -11,13 +11,13 @@ import (
 	"path/filepath"
 	"time"
 
-	"github.com/luxfi/cli/pkg/application"
-	"github.com/luxfi/cli/pkg/binutils"
-	"github.com/luxfi/cli/pkg/route"
-	"github.com/luxfi/constants"
-	"github.com/luxfi/netrunner/client"
-	"github.com/luxfi/netrunner/server"
-	"github.com/luxfi/sdk/models"
+	"lux.network/cli/pkg/application"
+	"lux.network/cli/pkg/binutils"
+	"lux.network/cli/pkg/route"
+	"lux.network/constants"
+	"lux.network/netrunner/client"
+	"lux.network/netrunner/server"
+	"lux.network/sdk/models"
 )
 
 // ConnectionSettings contains connection information for a local network

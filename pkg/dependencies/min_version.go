@@ -9,10 +9,10 @@ import (
 
 	"golang.org/x/mod/semver"
 
-	"github.com/luxfi/sdk/models"
+	"lux.network/sdk/models"
 
-	"github.com/luxfi/cli/pkg/application"
-	"github.com/luxfi/constants"
+	"lux.network/cli/pkg/application"
+	"lux.network/constants"
 )
 
 func CheckVersionIsOverMin(app *application.Lux, dependencyName string, network models.Network, version string) error {

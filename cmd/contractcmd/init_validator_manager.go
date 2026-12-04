@@ -7,24 +7,24 @@ import (
 	"fmt"
 	"math/big"
 
-	"github.com/luxfi/cli/cmd/flags"
-	"github.com/luxfi/cli/cmd/networkcmd"
-	"github.com/luxfi/cli/pkg/blockchain"
-	"github.com/luxfi/cli/pkg/chainvalidators"
-	"github.com/luxfi/cli/pkg/cobrautils"
-	"github.com/luxfi/cli/pkg/networkoptions"
-	"github.com/luxfi/cli/pkg/signatureaggregator"
-	"github.com/luxfi/cli/pkg/ux"
-	"github.com/luxfi/constants"
-	"github.com/luxfi/ids"
-	luxlog "github.com/luxfi/log"
-	blockchainSDK "github.com/luxfi/sdk/blockchain"
-	"github.com/luxfi/sdk/contract"
-	"github.com/luxfi/sdk/models"
-	"github.com/luxfi/sdk/prompts"
-	validatormanagerSDK "github.com/luxfi/sdk/validatormanager"
+	"lux.network/cli/cmd/flags"
+	"lux.network/cli/cmd/networkcmd"
+	"lux.network/cli/pkg/blockchain"
+	"lux.network/cli/pkg/chainvalidators"
+	"lux.network/cli/pkg/cobrautils"
+	"lux.network/cli/pkg/networkoptions"
+	"lux.network/cli/pkg/signatureaggregator"
+	"lux.network/cli/pkg/ux"
+	"lux.network/constants"
+	"lux.network/ids"
+	luxlog "lux.network/log"
+	blockchainSDK "lux.network/sdk/blockchain"
+	"lux.network/sdk/contract"
+	"lux.network/sdk/models"
+	"lux.network/sdk/prompts"
+	validatormanagerSDK "lux.network/sdk/validatormanager"
 
-	"github.com/luxfi/geth/common"
+	"lux.network/geth/common"
 	"github.com/spf13/cobra"
 )
 
@@ -55,7 +55,7 @@ func newInitValidatorManagerCmd() *cobra.Command {
 	cmd := &cobra.Command{
 		Use:     "initValidatorManager blockchainName",
 		Short:   "Initializes Proof of Authority(PoA) or Proof of Stake(PoS) Validator Manager on a given Network and Blockchain",
-		Long:    "Initializes Proof of Authority(PoA) or Proof of Stake(PoS)Validator Manager contract on a Blockchain and sets up initial validator set on the Blockchain. For more info on Validator Manager, please head to https://github.com/luxfi/warp-contracts/tree/main/contracts/validator-manager",
+		Long:    "Initializes Proof of Authority(PoA) or Proof of Stake(PoS)Validator Manager contract on a Blockchain and sets up initial validator set on the Blockchain. For more info on Validator Manager, please head to https://github.com/luxdao/warp-contracts/tree/main/contracts/validator-manager",
 		RunE:    initValidatorManager,
 		PreRunE: cobrautils.ExactArgs(1),
 	}

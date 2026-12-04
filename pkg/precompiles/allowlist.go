@@ -8,8 +8,8 @@ import (
 	_ "embed" // embed is used for embedding ABI files
 	"math/big"
 
-	"github.com/luxfi/crypto"
-	"github.com/luxfi/sdk/contract"
+	"lux.network/crypto"
+	"lux.network/sdk/contract"
 )
 
 // SetAdmin sets an address as admin in a precompile's allow list.

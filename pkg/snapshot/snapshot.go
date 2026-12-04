@@ -19,9 +19,9 @@ import (
 	"time"
 
 	"github.com/klauspost/compress/zstd"
-	"github.com/luxfi/cli/pkg/ux"
-	"github.com/luxfi/database"
-	"github.com/luxfi/database/zapdb"
+	"lux.network/cli/pkg/ux"
+	"lux.network/database"
+	"lux.network/database/zapdb"
 )
 
 // ChunkSize is the maximum size for a backup chunk (99MB to fit GitHub limits)

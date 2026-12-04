@@ -8,7 +8,7 @@ import (
 	"path/filepath"
 	"testing"
 
-	"github.com/luxfi/cli/pkg/utils"
+	"lux.network/cli/pkg/utils"
 )
 
 func TestVMID(t *testing.T) {

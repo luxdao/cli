@@ -8,10 +8,10 @@ import (
 	"encoding/hex"
 	"fmt"
 
-	"github.com/luxfi/ids"
-	"github.com/luxfi/proto/p/signer"
-	"github.com/luxfi/proto/p/txs"
-	"github.com/luxfi/sdk/models"
+	"lux.network/ids"
+	"lux.network/proto/p/signer"
+	"lux.network/proto/p/txs"
+	"lux.network/sdk/models"
 )
 
 // ChainValidator represents a typed validator for a chain.

@@ -7,9 +7,9 @@ import (
 	"os"
 	"path/filepath"
 
-	"github.com/luxfi/cli/pkg/application"
-	"github.com/luxfi/cli/pkg/binpaths"
-	"github.com/luxfi/constants"
+	"lux.network/cli/pkg/application"
+	"lux.network/cli/pkg/binpaths"
+	"lux.network/constants"
 )
 
 const (

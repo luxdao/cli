@@ -8,7 +8,7 @@ import (
 	"testing"
 	"time"
 
-	"github.com/luxfi/sdk/models"
+	"lux.network/sdk/models"
 	"github.com/stretchr/testify/require"
 )
 

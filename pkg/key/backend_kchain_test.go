@@ -8,8 +8,8 @@ import (
 	"math/big"
 	"testing"
 
-	"github.com/luxfi/crypto/mlkem"
-	"github.com/luxfi/crypto/threshold"
+	"lux.network/crypto/mlkem"
+	"lux.network/crypto/threshold"
 )
 
 func TestKChainBackendType(t *testing.T) {

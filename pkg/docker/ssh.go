@@ -9,11 +9,11 @@ import (
 	"path/filepath"
 	"time"
 
-	"github.com/luxfi/cli/pkg/remoteconfig"
-	"github.com/luxfi/cli/pkg/utils"
-	"github.com/luxfi/cli/pkg/ux"
-	"github.com/luxfi/constants"
-	"github.com/luxfi/sdk/models"
+	"lux.network/cli/pkg/remoteconfig"
+	"lux.network/cli/pkg/utils"
+	"lux.network/cli/pkg/ux"
+	"lux.network/constants"
+	"lux.network/sdk/models"
 )
 
 // ValidateComposeFile validates a docker-compose file on a remote host.

@@ -15,7 +15,7 @@ Set up your development environment for blockchain development:
 
 ```bash
 # 1. Install Lux CLI
-curl -sSfL https://raw.githubusercontent.com/luxfi/cli/main/scripts/install.sh | sh
+curl -sSfL https://raw.githubusercontent.com/luxdao/cli/main/scripts/install.sh | sh
 
 # 2. Add to PATH
 echo 'export PATH=$PATH:~/.lux/bin' >> ~/.bashrc
@@ -362,7 +362,7 @@ jobs:
 
     - name: Install Lux CLI
       run: |
-        curl -sSfL https://raw.githubusercontent.com/luxfi/cli/main/scripts/install.sh | sh
+        curl -sSfL https://raw.githubusercontent.com/luxdao/cli/main/scripts/install.sh | sh
         echo "$HOME/.lux/bin" >> $GITHUB_PATH
 
     - name: Start Network

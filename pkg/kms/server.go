@@ -14,7 +14,7 @@ import (
 )
 
 // Server provides the HTTP API for KMS operations.
-// API is compatible with the kms-go SDK client at github.com/luxfi/kms-go
+// API is compatible with the kms-go SDK client at lux.network/kms-go
 type Server struct {
 	kms    *KMS
 	mpc    *MPCManager

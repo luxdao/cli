@@ -9,8 +9,8 @@ import (
 	"os/exec"
 	"path/filepath"
 
-	"github.com/luxfi/cli/pkg/key"
-	"github.com/luxfi/cli/pkg/ux"
+	"lux.network/cli/pkg/key"
+	"lux.network/cli/pkg/ux"
 )
 
 const (
@@ -22,7 +22,7 @@ const (
 	localCChainID      = 31337
 	localnetValidators = 3
 	// lightMnemonic re-exports the single source of truth (key.LightMnemonic
-	// → github.com/luxfi/light.Mnemonic); do not re-declare the literal.
+	// → lux.network/light.Mnemonic); do not re-declare the literal.
 	lightMnemonic = key.LightMnemonic
 )
 

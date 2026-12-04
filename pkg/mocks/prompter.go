@@ -10,8 +10,8 @@ import (
 	"math/big"
 	"time"
 
-	"github.com/luxfi/crypto"
-	"github.com/luxfi/ids"
+	"lux.network/crypto"
+	"lux.network/ids"
 )
 
 // Prompter is a mock implementation of the Prompter interface for testing

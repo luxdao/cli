@@ -9,8 +9,8 @@ import (
 	"os"
 	"path/filepath"
 
-	"github.com/luxfi/cli/pkg/ux"
-	luxconfig "github.com/luxfi/config"
+	"lux.network/cli/pkg/ux"
+	luxconfig "lux.network/config"
 	"github.com/olekukonko/tablewriter"
 	"github.com/spf13/cobra"
 )

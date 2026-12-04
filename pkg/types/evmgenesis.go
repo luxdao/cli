@@ -4,7 +4,7 @@
 package types
 
 import (
-	"github.com/luxfi/evm/core"
+	"lux.network/evm/core"
 )
 
 // EvmGenesis represents an EVM genesis configuration

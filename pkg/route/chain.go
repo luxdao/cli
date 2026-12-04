@@ -7,7 +7,7 @@ package route
 import (
 	"strings"
 
-	"github.com/luxfi/constants"
+	"lux.network/constants"
 )
 
 // base is the prefix every luxd route hangs from: the node's own endpoints

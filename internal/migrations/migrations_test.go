@@ -8,11 +8,11 @@ import (
 	"errors"
 	"testing"
 
-	"github.com/luxfi/cli/pkg/application"
-	"github.com/luxfi/cli/pkg/config"
-	"github.com/luxfi/cli/pkg/prompts"
-	"github.com/luxfi/cli/pkg/ux"
-	luxlog "github.com/luxfi/log"
+	"lux.network/cli/pkg/application"
+	"lux.network/cli/pkg/config"
+	"lux.network/cli/pkg/prompts"
+	"lux.network/cli/pkg/ux"
+	luxlog "lux.network/log"
 	"github.com/stretchr/testify/require"
 )
 

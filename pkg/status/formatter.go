@@ -9,7 +9,7 @@ import (
 	"io"
 	"strings"
 
-	"github.com/luxfi/cli/pkg/route"
+	"lux.network/cli/pkg/route"
 	"gopkg.in/yaml.v3"
 )
 

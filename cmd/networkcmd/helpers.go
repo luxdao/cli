@@ -6,11 +6,11 @@ package networkcmd
 import (
 	"fmt"
 
-	"github.com/luxfi/cli/pkg/application"
-	"github.com/luxfi/ids"
-	"github.com/luxfi/sdk/contract"
-	"github.com/luxfi/sdk/models"
-	"github.com/luxfi/sdk/prompts"
+	"lux.network/cli/pkg/application"
+	"lux.network/ids"
+	"lux.network/sdk/contract"
+	"lux.network/sdk/models"
+	"lux.network/sdk/prompts"
 )
 
 // GetProxyOwnerPrivateKey retrieves the private key for a proxy contract owner.

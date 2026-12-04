@@ -10,7 +10,7 @@ import (
 	"os"
 	"time"
 
-	"github.com/luxfi/cli/cmd"
+	"lux.network/cli/cmd"
 )
 
 func init() {

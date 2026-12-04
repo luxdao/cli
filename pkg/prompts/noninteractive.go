@@ -10,9 +10,9 @@ import (
 	"net/url"
 	"time"
 
-	"github.com/luxfi/crypto/common"
-	"github.com/luxfi/ids"
-	"github.com/luxfi/sdk/models"
+	"lux.network/crypto/common"
+	"lux.network/ids"
+	"lux.network/sdk/models"
 )
 
 // ErrNonInteractive is returned when a prompt is attempted in non-interactive mode.

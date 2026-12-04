@@ -11,11 +11,11 @@ import (
 	"strings"
 	"time"
 
-	"github.com/luxfi/cli/pkg/application"
-	"github.com/luxfi/cli/pkg/binutils"
-	"github.com/luxfi/cli/pkg/prompts"
-	"github.com/luxfi/cli/pkg/ux"
-	"github.com/luxfi/constants"
+	"lux.network/cli/pkg/application"
+	"lux.network/cli/pkg/binutils"
+	"lux.network/cli/pkg/prompts"
+	"lux.network/cli/pkg/ux"
+	"lux.network/constants"
 	"github.com/spf13/cobra"
 	"golang.org/x/mod/semver"
 )

@@ -8,8 +8,8 @@ import (
 	"os"
 	"time"
 
-	"github.com/luxfi/ids"
-	"github.com/luxfi/sdk/models"
+	"lux.network/ids"
+	"lux.network/sdk/models"
 )
 
 // StartLedgerSim simulates ledger interaction for testing

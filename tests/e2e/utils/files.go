@@ -7,7 +7,7 @@ import (
 	"os"
 	"strings"
 
-	"github.com/luxfi/constants"
+	"lux.network/constants"
 )
 
 // CreateTmpFile creates a temporary file with the given name prefix and content

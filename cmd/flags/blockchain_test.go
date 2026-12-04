@@ -7,8 +7,8 @@ import (
 	"fmt"
 	"testing"
 
-	"github.com/luxfi/cli/pkg/application"
-	"github.com/luxfi/cli/pkg/prompts/mocks"
+	"lux.network/cli/pkg/application"
+	"lux.network/cli/pkg/prompts/mocks"
 	"github.com/spf13/cobra"
 	"github.com/stretchr/testify/require"
 )

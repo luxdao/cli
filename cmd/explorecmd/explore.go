@@ -11,8 +11,8 @@ import (
 	"runtime"
 	"strings"
 
-	"github.com/luxfi/cli/pkg/application"
-	"github.com/luxfi/cli/pkg/route"
+	"lux.network/cli/pkg/application"
+	"lux.network/cli/pkg/route"
 	"github.com/spf13/cobra"
 )
 
@@ -101,7 +101,7 @@ func startExplorer(cmd *cobra.Command, args []string) error {
 	// Find the explorer binary
 	explorerBin := findExplorerBinary()
 	if explorerBin == "" {
-		return fmt.Errorf("explorer binary not found. Install with:\n  go install github.com/luxfi/explorer/cmd/indexer@latest")
+		return fmt.Errorf("explorer binary not found. Install with:\n  go install lux.network/explorer/cmd/indexer@latest")
 	}
 
 	// Check if already running

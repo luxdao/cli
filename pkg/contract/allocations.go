@@ -8,13 +8,13 @@ import (
 	"fmt"
 	"math/big"
 
-	"github.com/luxfi/cli/pkg/application"
-	"github.com/luxfi/cli/pkg/key"
-	"github.com/luxfi/cli/pkg/utils"
-	"github.com/luxfi/crypto"
-	"github.com/luxfi/evm/precompile/contracts/nativeminter"
-	"github.com/luxfi/genesis/pkg/genesis"
-	"github.com/luxfi/sdk/models"
+	"lux.network/cli/pkg/application"
+	"lux.network/cli/pkg/key"
+	"lux.network/cli/pkg/utils"
+	"lux.network/crypto"
+	"lux.network/evm/precompile/contracts/nativeminter"
+	"lux.network/genesis/pkg/genesis"
+	"lux.network/sdk/models"
 )
 
 // returns information for the blockchain default allocation key

@@ -14,11 +14,11 @@ import (
 	"strings"
 	"time"
 
-	"github.com/luxfi/cli/pkg/utils"
-	"github.com/luxfi/cli/pkg/ux"
-	"github.com/luxfi/constants"
-	"github.com/luxfi/sdk/models"
-	sdkutils "github.com/luxfi/util"
+	"lux.network/cli/pkg/utils"
+	"lux.network/cli/pkg/ux"
+	"lux.network/constants"
+	"lux.network/sdk/models"
+	sdkutils "lux.network/util"
 
 	"github.com/aws/aws-sdk-go-v2/aws"
 	"github.com/aws/aws-sdk-go-v2/config"

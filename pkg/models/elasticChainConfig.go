@@ -7,7 +7,7 @@ package models
 import (
 	"time"
 
-	"github.com/luxfi/ids"
+	"lux.network/ids"
 )
 
 // ElasticChainConfig contains configuration for elastic chain transformations.

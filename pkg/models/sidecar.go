@@ -5,8 +5,8 @@
 package models
 
 import (
-	"github.com/luxfi/ids"
-	"github.com/luxfi/netrunner/utils"
+	"lux.network/ids"
+	"lux.network/netrunner/utils"
 )
 
 // TokenInfo contains token metadata.

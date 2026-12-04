@@ -12,8 +12,8 @@ import (
 	"net/http"
 	"time"
 
-	"github.com/luxfi/cli/pkg/application"
-	"github.com/luxfi/cli/pkg/route"
+	"lux.network/cli/pkg/application"
+	"lux.network/cli/pkg/route"
 	"github.com/spf13/cobra"
 )
 

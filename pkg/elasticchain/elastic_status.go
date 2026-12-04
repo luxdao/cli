@@ -7,9 +7,9 @@ import (
 	"errors"
 	"os"
 
-	"github.com/luxfi/cli/pkg/application"
-	"github.com/luxfi/cli/pkg/models"
-	"github.com/luxfi/cli/pkg/ux"
+	"lux.network/cli/pkg/application"
+	"lux.network/cli/pkg/models"
+	"lux.network/cli/pkg/ux"
 )
 
 // GetLocalElasticChainsFromFile returns the list of local elastic chains.

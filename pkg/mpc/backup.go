@@ -15,7 +15,7 @@ import (
 	"time"
 
 	"github.com/klauspost/compress/zstd"
-	"github.com/luxfi/cli/pkg/cloud/storage"
+	"lux.network/cli/pkg/cloud/storage"
 )
 
 // BackupManifest contains metadata about an MPC backup.

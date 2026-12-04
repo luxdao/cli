@@ -10,8 +10,8 @@ import (
 
 	"golang.org/x/mod/semver"
 
-	"github.com/luxfi/cli/pkg/application"
-	"github.com/luxfi/constants"
+	"lux.network/cli/pkg/application"
+	"lux.network/constants"
 )
 
 type CLIMinVersionMap struct {

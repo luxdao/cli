@@ -9,9 +9,9 @@ import (
 	"path"
 	"strings"
 
-	"github.com/luxfi/cli/pkg/application"
-	"github.com/luxfi/cli/pkg/ux"
-	"github.com/luxfi/constants"
+	"lux.network/cli/pkg/application"
+	"lux.network/cli/pkg/ux"
+	"lux.network/constants"
 )
 
 const gitExtension = ".git"

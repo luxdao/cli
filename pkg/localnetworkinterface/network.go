@@ -9,9 +9,9 @@ import (
 	"errors"
 	"strings"
 
-	"github.com/luxfi/cli/pkg/application"
-	"github.com/luxfi/constants"
-	sdkinfo "github.com/luxfi/sdk/info"
+	"lux.network/cli/pkg/application"
+	"lux.network/constants"
+	sdkinfo "lux.network/sdk/info"
 )
 
 // StatusChecker provides network status checking operations.

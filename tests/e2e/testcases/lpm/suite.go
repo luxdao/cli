@@ -6,8 +6,8 @@ package lpm
 import (
 	"fmt"
 
-	"github.com/luxfi/cli/tests/e2e/commands"
-	"github.com/luxfi/cli/tests/e2e/utils"
+	"lux.network/cli/tests/e2e/commands"
+	"lux.network/cli/tests/e2e/utils"
 	ginkgo "github.com/onsi/ginkgo/v2"
 	"github.com/onsi/gomega"
 )
@@ -18,7 +18,7 @@ const (
 	vmid1  = "srEXiWaHuhNyGwPUi444Tu47ZEDwxTWrbQiuD7FmgSAQ6X7Dy"
 	vmid2  = "sqja3uK17MJxfC7AN8nGadBw9JK5BcrsNwNynsqP5Gih8M5Bm"
 
-	testRepo = "https://github.com/luxfi/test-chain-configs"
+	testRepo = "https://github.com/luxdao/test-chain-configs"
 )
 
 var _ = ginkgo.Describe("[LPM]", func() {
@@ -46,7 +46,7 @@ var _ = ginkgo.Describe("[LPM]", func() {
 	})
 
 	ginkgo.It("can import from core", func() {
-		repo := "luxfi/plugins-core"
+		repo := "lux.network/plugins-core"
 		commands.ImportChainConfig(repo, chain1)
 	})
 

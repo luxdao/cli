@@ -7,8 +7,8 @@ package packageman
 import (
 	"fmt"
 
-	"github.com/luxfi/cli/tests/e2e/commands"
-	"github.com/luxfi/cli/tests/e2e/utils"
+	"lux.network/cli/tests/e2e/commands"
+	"lux.network/cli/tests/e2e/utils"
 	"github.com/onsi/ginkgo/v2"
 	"github.com/onsi/gomega"
 )

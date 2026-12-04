@@ -18,17 +18,17 @@ import (
 	"text/template"
 	"time"
 
-	"github.com/luxfi/cli/pkg/application"
-	"github.com/luxfi/cli/pkg/binutils"
-	"github.com/luxfi/cli/pkg/docker"
-	"github.com/luxfi/cli/pkg/monitoring"
-	"github.com/luxfi/cli/pkg/remoteconfig"
-	"github.com/luxfi/cli/pkg/route"
-	"github.com/luxfi/cli/pkg/utils"
-	"github.com/luxfi/cli/pkg/ux"
-	"github.com/luxfi/constants"
-	"github.com/luxfi/ids"
-	"github.com/luxfi/sdk/models"
+	"lux.network/cli/pkg/application"
+	"lux.network/cli/pkg/binutils"
+	"lux.network/cli/pkg/docker"
+	"lux.network/cli/pkg/monitoring"
+	"lux.network/cli/pkg/remoteconfig"
+	"lux.network/cli/pkg/route"
+	"lux.network/cli/pkg/utils"
+	"lux.network/cli/pkg/ux"
+	"lux.network/constants"
+	"lux.network/ids"
+	"lux.network/sdk/models"
 )
 
 type scriptInputs struct {
@@ -312,7 +312,7 @@ func RunSSHCopyMonitoringDashboards(host *models.Host, monitoringDashboardPath s
 		}
 	} else {
 		// Download dashboards from GitHub releases
-		dashboardsURL := "https://github.com/luxfi/node/releases/latest/download/monitoring-dashboards.tar.gz"
+		dashboardsURL := "https://github.com/luxdao/node/releases/latest/download/monitoring-dashboards.tar.gz"
 		tempFile := "/tmp/monitoring-dashboards.tar.gz"
 
 		// Download dashboards archive

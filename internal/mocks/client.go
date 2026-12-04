@@ -5,11 +5,11 @@ package mocks
 import (
 	context "context"
 
-	client "github.com/luxfi/netrunner/client"
+	client "lux.network/netrunner/client"
 
 	mock "github.com/stretchr/testify/mock"
 
-	rpcpb "github.com/luxfi/netrunner/rpcpb"
+	rpcpb "lux.network/netrunner/rpcpb"
 
 	time "time"
 )

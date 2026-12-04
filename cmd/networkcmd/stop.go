@@ -10,12 +10,12 @@ import (
 	"strconv"
 	"strings"
 
-	"github.com/luxfi/cli/pkg/binutils"
-	"github.com/luxfi/cli/pkg/snapshot"
-	"github.com/luxfi/cli/pkg/ux"
-	"github.com/luxfi/constants"
-	"github.com/luxfi/netrunner/local"
-	"github.com/luxfi/netrunner/server"
+	"lux.network/cli/pkg/binutils"
+	"lux.network/cli/pkg/snapshot"
+	"lux.network/cli/pkg/ux"
+	"lux.network/constants"
+	"lux.network/netrunner/local"
+	"lux.network/netrunner/server"
 	"github.com/spf13/cobra"
 )
 

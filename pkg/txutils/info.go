@@ -7,14 +7,14 @@ import (
 	"context"
 	"fmt"
 
-	"github.com/luxfi/address"
-	"github.com/luxfi/cli/pkg/key"
-	"github.com/luxfi/constants"
-	"github.com/luxfi/ids"
-	"github.com/luxfi/proto/p/txs"
-	"github.com/luxfi/sdk/models"
-	"github.com/luxfi/sdk/platformvm"
-	"github.com/luxfi/utxo/secp256k1fx"
+	"lux.network/address"
+	"lux.network/cli/pkg/key"
+	"lux.network/constants"
+	"lux.network/ids"
+	"lux.network/proto/p/txs"
+	"lux.network/sdk/models"
+	"lux.network/sdk/platformvm"
+	"lux.network/utxo/secp256k1fx"
 )
 
 // GetNetwork returns the network model associated with a tx.

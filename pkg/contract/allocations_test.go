@@ -6,7 +6,7 @@ package contract
 import (
 	"testing"
 
-	"github.com/luxfi/crypto"
+	"lux.network/crypto"
 	"github.com/stretchr/testify/require"
 )
 

@@ -5,7 +5,7 @@
 package models
 
 // Reserved for future use with IDs
-// "github.com/luxfi/ids"
+// "lux.network/ids"
 
 // L2Config represents a based rollup configuration
 type L2Config struct {

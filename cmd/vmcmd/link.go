@@ -11,9 +11,9 @@ import (
 	"strings"
 	"time"
 
-	"github.com/luxfi/cli/pkg/utils"
-	"github.com/luxfi/cli/pkg/ux"
-	luxconfig "github.com/luxfi/config"
+	"lux.network/cli/pkg/utils"
+	"lux.network/cli/pkg/ux"
+	luxconfig "lux.network/config"
 	"github.com/spf13/cobra"
 )
 
@@ -28,13 +28,13 @@ func newLinkCmd() *cobra.Command {
 Creates a proper package entry and VMID symlink for a locally built VM binary.
 Use this during development to test local builds with the node.
 
-Package format: <org>/<name> (e.g., luxfi/evm, myuser/myvm)
+Package format: <org>/<name> (e.g., lux.network/evm, myuser/myvm)
 
 The binary must exist and be executable.
 
 Examples:
-  lux vm link luxfi/evm ~/work/lux/evm/build/evm
-  lux vm link luxfi/evm ~/work/lux/evm/build/evm --version v1.2.3-dev
+  lux vm link lux.network/evm ~/work/lux/evm/build/evm
+  lux vm link lux.network/evm ~/work/lux/evm/build/evm --version v1.2.3-dev
   lux vm link myuser/myvm /path/to/myvm/build/myvm`,
 		Args: cobra.ExactArgs(2),
 		RunE: runLink,

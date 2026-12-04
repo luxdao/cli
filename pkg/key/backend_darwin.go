@@ -19,7 +19,7 @@ import (
 	"sync"
 	"time"
 
-	"github.com/luxfi/crypto/secp256k1"
+	"lux.network/crypto/secp256k1"
 )
 
 // KeychainBackend uses macOS Keychain with optional TouchID/biometrics

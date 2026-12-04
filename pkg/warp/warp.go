@@ -7,7 +7,7 @@ package warp
 import (
 	"math/big"
 
-	"github.com/luxfi/cli/pkg/application"
+	"lux.network/cli/pkg/application"
 )
 
 // WarpInfo contains information about Warp configuration

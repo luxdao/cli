@@ -4,11 +4,11 @@
 package keychain
 
 import (
-	"github.com/luxfi/ids"
-	nodekeychain "github.com/luxfi/keychain"
-	walletkeychain "github.com/luxfi/keychain"
-	"github.com/luxfi/math/set"
-	"github.com/luxfi/utxo/secp256k1fx"
+	"lux.network/ids"
+	nodekeychain "lux.network/keychain"
+	walletkeychain "lux.network/keychain"
+	"lux.network/math/set"
+	"lux.network/utxo/secp256k1fx"
 )
 
 // NodeToLedgerWrapper wraps a node keychain to implement ledger keychain interface

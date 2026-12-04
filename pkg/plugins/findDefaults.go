@@ -10,10 +10,10 @@ import (
 	"strings"
 
 	"github.com/kardianos/osext"
-	"github.com/luxfi/cli/pkg/ux"
-	"github.com/luxfi/config"
-	"github.com/luxfi/constants"
-	luxlog "github.com/luxfi/log"
+	"lux.network/cli/pkg/ux"
+	"lux.network/config"
+	"lux.network/constants"
+	luxlog "lux.network/log"
 	"github.com/shirou/gopsutil/process"
 )
 

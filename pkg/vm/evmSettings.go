@@ -6,7 +6,7 @@ package vm
 import (
 	"math/big"
 
-	"github.com/luxfi/sdk/fees"
+	"lux.network/sdk/fees"
 )
 
 const (

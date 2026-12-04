@@ -13,10 +13,10 @@ import (
 	"strings"
 	"time"
 
-	"github.com/luxfi/cli/pkg/ux"
-	"github.com/luxfi/constants"
-	"github.com/luxfi/crypto"
-	genesiscfg "github.com/luxfi/genesis/configs"
+	"lux.network/cli/pkg/ux"
+	"lux.network/constants"
+	"lux.network/crypto"
+	genesiscfg "lux.network/genesis/configs"
 	"github.com/spf13/cobra"
 	"golang.org/x/crypto/ripemd160" //nolint:gosec // G507: Required for legacy address derivation
 )
@@ -698,7 +698,7 @@ func bech32Polymod(values []byte) uint32 {
 // getDefaultCChainGenesis returns the canonical C-chain genesis from the genesis repo.
 // Falls back to a minimal genesis only if canonical config is not available.
 func getDefaultCChainGenesis(networkID uint32) string {
-	// Try to get canonical genesis from github.com/luxfi/genesis/configs
+	// Try to get canonical genesis from lux.network/genesis/configs
 	genesisBytes, err := genesiscfg.GetCanonicalGenesisBytes(networkID)
 	if err == nil {
 		// Parse and extract cChainGenesis

@@ -6,7 +6,7 @@ package remoteconfig
 import (
 	"embed"
 
-	"github.com/luxfi/cli/pkg/utils"
+	"lux.network/cli/pkg/utils"
 )
 
 //go:embed templates/*

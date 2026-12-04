@@ -9,7 +9,7 @@ import (
 	"fmt"
 	"os"
 
-	"github.com/luxfi/cli/pkg/status"
+	"lux.network/cli/pkg/status"
 	"github.com/spf13/cobra"
 )
 

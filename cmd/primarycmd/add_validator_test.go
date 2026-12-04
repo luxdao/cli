@@ -6,7 +6,7 @@ package primarycmd
 import (
 	"testing"
 
-	"github.com/luxfi/address"
+	"lux.network/address"
 )
 
 // An unstated --reward-address must stay nil rather than becoming some

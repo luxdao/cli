@@ -14,9 +14,9 @@ import (
 	"strings"
 	"time"
 
-	"github.com/luxfi/cli/pkg/route"
-	"github.com/luxfi/cli/pkg/ux"
-	"github.com/luxfi/constants"
+	"lux.network/cli/pkg/route"
+	"lux.network/cli/pkg/ux"
+	"lux.network/constants"
 	"github.com/spf13/cobra"
 	"github.com/spf13/viper"
 )
@@ -101,7 +101,7 @@ Hardhat, Foundry, and other Ethereum tooling.
 
 FHE Support:
   The T-Chain provides threshold homomorphic encryption for confidential
-  smart contracts. Use FHE precompiles at 0x0200...0080 or the @luxfi/fhe SDK.
+  smart contracts. Use FHE precompiles at 0x0200...0080 or the @luxdao/fhe SDK.
 
 DEX / D-Chain:
   The public default luxd does NOT include the DEX D-Chain. To launch the

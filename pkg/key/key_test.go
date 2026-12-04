@@ -9,8 +9,8 @@ import (
 	"path/filepath"
 	"testing"
 
-	"github.com/luxfi/crypto/cb58"
-	"github.com/luxfi/crypto/secp256k1"
+	"lux.network/crypto/cb58"
+	"lux.network/crypto/secp256k1"
 )
 
 const (

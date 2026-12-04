@@ -11,7 +11,7 @@ import (
 	"path/filepath"
 	"time"
 
-	"github.com/luxfi/sdk/models"
+	"lux.network/sdk/models"
 )
 
 // CloudProvider represents a cloud provider type.

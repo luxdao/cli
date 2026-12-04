@@ -9,9 +9,9 @@ import (
 	"math/big"
 	"time"
 
-	"github.com/luxfi/cli/pkg/application"
-	"github.com/luxfi/cli/pkg/ux"
-	"github.com/luxfi/geth/common"
+	"lux.network/cli/pkg/application"
+	"lux.network/cli/pkg/ux"
+	"lux.network/geth/common"
 	"github.com/spf13/cobra"
 )
 

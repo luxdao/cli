@@ -9,7 +9,7 @@ import (
 	"os/exec"
 	"path/filepath"
 
-	"github.com/luxfi/cli/pkg/ux"
+	"lux.network/cli/pkg/ux"
 )
 
 // K8sNetworkConfig holds configuration for K8s network deployment via Helm.
@@ -62,7 +62,7 @@ func StartK8sNetwork(cfg K8sNetworkConfig) error {
 	}
 
 	// Image override
-	if cfg.Image != "" && cfg.Image != "ghcr.io/luxfi/node:latest" {
+	if cfg.Image != "" && cfg.Image != "oci.hanzo.ai/luxdao/node:latest" {
 		args = append(args, "--set", "image.tag="+cfg.Image)
 	}
 

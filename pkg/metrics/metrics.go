@@ -9,11 +9,11 @@ import (
 	"runtime"
 	"strings"
 
-	"github.com/luxfi/cli/pkg/application"
-	"github.com/luxfi/cli/pkg/utils"
-	"github.com/luxfi/cli/pkg/ux"
-	"github.com/luxfi/constants"
-	luxlog "github.com/luxfi/log"
+	"lux.network/cli/pkg/application"
+	"lux.network/cli/pkg/utils"
+	"lux.network/cli/pkg/ux"
+	"lux.network/constants"
+	luxlog "lux.network/log"
 	"github.com/spf13/cobra"
 
 	insights "github.com/hanzoai/insights-go"

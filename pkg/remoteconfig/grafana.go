@@ -3,7 +3,7 @@
 
 package remoteconfig
 
-import "github.com/luxfi/cli/pkg/utils"
+import "lux.network/cli/pkg/utils"
 
 func RenderGrafanaLokiDataSourceConfig() ([]byte, error) {
 	return templates.ReadFile("templates/grafana-loki-datasource.yaml")

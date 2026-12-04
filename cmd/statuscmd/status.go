@@ -13,7 +13,7 @@ import (
 	"strings"
 	"time"
 
-	"github.com/luxfi/log"
+	"lux.network/log"
 	"github.com/spf13/cobra"
 )
 
@@ -445,7 +445,7 @@ func supportsPQTLS() bool {
 }
 
 // Example usage in main.go:
-// import "github.com/luxfi/cli/cmd/statuscmd"
+// import "lux.network/cli/cmd/statuscmd"
 // func init() {
 //     rootCmd.AddCommand(statuscmd.StatusCmd)
 // }

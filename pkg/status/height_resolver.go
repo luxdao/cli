@@ -13,7 +13,7 @@ import (
 	"strings"
 	"time"
 
-	"github.com/luxfi/cli/pkg/utils"
+	"lux.network/cli/pkg/utils"
 )
 
 // HeightResolver defines the interface for resolving chain heights

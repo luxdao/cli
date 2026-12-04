@@ -4,9 +4,9 @@
 package precompiles
 
 import (
-	"github.com/luxfi/crypto/common"
-	"github.com/luxfi/evm/precompile/contracts/nativeminter"
-	"github.com/luxfi/evm/precompile/contracts/warp"
+	"lux.network/crypto/common"
+	"lux.network/evm/precompile/contracts/nativeminter"
+	"lux.network/evm/precompile/contracts/warp"
 )
 
 var (

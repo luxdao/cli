@@ -9,8 +9,8 @@ import (
 	"path/filepath"
 	"strings"
 
-	"github.com/luxfi/cli/pkg/mpc"
-	"github.com/luxfi/cli/pkg/ux"
+	"lux.network/cli/pkg/mpc"
+	"lux.network/cli/pkg/ux"
 	"github.com/spf13/cobra"
 )
 

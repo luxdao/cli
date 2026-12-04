@@ -9,15 +9,15 @@ import (
 	"sync"
 	"time"
 
-	apiinfo "github.com/luxfi/api/info"
-	"github.com/luxfi/cli/pkg/ansible"
-	"github.com/luxfi/cli/pkg/application"
-	"github.com/luxfi/cli/pkg/ssh"
-	"github.com/luxfi/cli/pkg/utils"
-	"github.com/luxfi/cli/pkg/ux"
-	"github.com/luxfi/constants"
-	"github.com/luxfi/sdk/models"
-	sdkutils "github.com/luxfi/util"
+	apiinfo "lux.network/api/info"
+	"lux.network/cli/pkg/ansible"
+	"lux.network/cli/pkg/application"
+	"lux.network/cli/pkg/ssh"
+	"lux.network/cli/pkg/utils"
+	"lux.network/cli/pkg/ux"
+	"lux.network/constants"
+	"lux.network/sdk/models"
+	sdkutils "lux.network/util"
 )
 
 const (

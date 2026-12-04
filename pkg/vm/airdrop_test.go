@@ -7,11 +7,11 @@ import (
 	"math/big"
 	"testing"
 
-	"github.com/luxfi/cli/internal/mocks"
-	"github.com/luxfi/cli/pkg/application"
-	"github.com/luxfi/cli/pkg/statemachine"
-	"github.com/luxfi/crypto"
-	"github.com/luxfi/geth/common"
+	"lux.network/cli/internal/mocks"
+	"lux.network/cli/pkg/application"
+	"lux.network/cli/pkg/statemachine"
+	"lux.network/crypto"
+	"lux.network/geth/common"
 	"github.com/stretchr/testify/mock"
 )
 

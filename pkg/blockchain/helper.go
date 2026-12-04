@@ -10,18 +10,18 @@ import (
 	"fmt"
 	"time"
 
-	"github.com/luxfi/ids"
+	"lux.network/ids"
 
-	apiinfo "github.com/luxfi/api/info"
-	"github.com/luxfi/cli/pkg/application"
-	"github.com/luxfi/cli/pkg/localnet"
-	"github.com/luxfi/cli/pkg/utils"
-	"github.com/luxfi/cli/pkg/ux"
-	"github.com/luxfi/math/set"
-	"github.com/luxfi/proto/p/signer"
-	sdkinfo "github.com/luxfi/sdk/info"
-	"github.com/luxfi/sdk/models"
-	"github.com/luxfi/sdk/platformvm"
+	apiinfo "lux.network/api/info"
+	"lux.network/cli/pkg/application"
+	"lux.network/cli/pkg/localnet"
+	"lux.network/cli/pkg/utils"
+	"lux.network/cli/pkg/ux"
+	"lux.network/math/set"
+	"lux.network/proto/p/signer"
+	sdkinfo "lux.network/sdk/info"
+	"lux.network/sdk/models"
+	"lux.network/sdk/platformvm"
 )
 
 // GetAggregatorExtraPeers returns a list of peers for the aggregator from the cluster.

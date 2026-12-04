@@ -8,11 +8,11 @@ import (
 	"os"
 	"time"
 
-	"github.com/luxfi/cli/pkg/chain"
-	"github.com/luxfi/cli/pkg/localnet"
-	"github.com/luxfi/cli/pkg/route"
-	"github.com/luxfi/cli/pkg/ux"
-	"github.com/luxfi/sdk/models"
+	"lux.network/cli/pkg/chain"
+	"lux.network/cli/pkg/localnet"
+	"lux.network/cli/pkg/route"
+	"lux.network/cli/pkg/ux"
+	"lux.network/sdk/models"
 	"github.com/spf13/cobra"
 )
 

@@ -4,10 +4,10 @@
 package blockchain
 
 import (
-	"github.com/luxfi/cli/pkg/application"
-	"github.com/luxfi/cli/pkg/ux"
-	"github.com/luxfi/sdk/models"
-	"github.com/luxfi/sdk/prompts"
+	"lux.network/cli/pkg/application"
+	"lux.network/cli/pkg/ux"
+	"lux.network/sdk/models"
+	"lux.network/sdk/prompts"
 )
 
 // PromptValidatorBalance prompts the user to enter a validator balance amount.

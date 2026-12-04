@@ -14,9 +14,9 @@ import (
 	"strings"
 	"time"
 
-	"github.com/luxfi/cli/pkg/route"
-	"github.com/luxfi/cli/pkg/ux"
-	"github.com/luxfi/sdk/models"
+	"lux.network/cli/pkg/route"
+	"lux.network/cli/pkg/ux"
+	"lux.network/sdk/models"
 	"github.com/spf13/cobra"
 )
 

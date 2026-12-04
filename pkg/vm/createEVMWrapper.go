@@ -8,11 +8,11 @@ import (
 	"math/big"
 	"strings"
 
-	"github.com/luxfi/cli/pkg/application"
-	"github.com/luxfi/cli/pkg/key"
-	"github.com/luxfi/cli/pkg/warp"
-	"github.com/luxfi/geth/common"
-	"github.com/luxfi/geth/core/types"
+	"lux.network/cli/pkg/application"
+	"lux.network/cli/pkg/key"
+	"lux.network/cli/pkg/warp"
+	"lux.network/geth/common"
+	"lux.network/geth/core/types"
 )
 
 // CreateEVMGenesisWithParams creates EVM genesis with extended parameters

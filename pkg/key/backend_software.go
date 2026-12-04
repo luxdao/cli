@@ -18,7 +18,7 @@ import (
 	"sync"
 	"time"
 
-	"github.com/luxfi/crypto/secp256k1"
+	"lux.network/crypto/secp256k1"
 	"golang.org/x/crypto/argon2"
 )
 

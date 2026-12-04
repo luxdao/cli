@@ -7,9 +7,9 @@ import (
 	"fmt"
 	"path/filepath"
 
-	"github.com/luxfi/cli/pkg/prompts"
-	"github.com/luxfi/cli/pkg/safety"
-	"github.com/luxfi/cli/pkg/ux"
+	"lux.network/cli/pkg/prompts"
+	"lux.network/cli/pkg/safety"
+	"lux.network/cli/pkg/ux"
 	"github.com/spf13/cobra"
 )
 

@@ -12,8 +12,8 @@ import (
 	"sync"
 	"time"
 
-	badger "github.com/luxfi/zapdb"
-	"github.com/luxfi/zapdb/options"
+	badger "lux.network/zapdb"
+	"lux.network/zapdb/options"
 )
 
 // StorageBackend defines the storage interface for KMS operations.

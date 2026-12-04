@@ -16,7 +16,7 @@ import (
 	"path/filepath"
 	"strings"
 
-	"github.com/luxfi/cli/cmd"
+	"lux.network/cli/cmd"
 	"github.com/spf13/cobra"
 )
 

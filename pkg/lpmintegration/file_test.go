@@ -8,10 +8,10 @@ import (
 	"path/filepath"
 	"testing"
 
-	"github.com/luxfi/cli/pkg/application"
-	"github.com/luxfi/cli/pkg/prompts"
-	"github.com/luxfi/constants"
-	luxlog "github.com/luxfi/log"
+	"lux.network/cli/pkg/application"
+	"lux.network/cli/pkg/prompts"
+	"lux.network/constants"
+	luxlog "lux.network/log"
 	"github.com/stretchr/testify/require"
 )
 

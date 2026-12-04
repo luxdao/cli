@@ -14,15 +14,15 @@ import (
 	"github.com/spf13/cobra"
 	"github.com/spf13/pflag"
 
-	"github.com/luxfi/cli/cmd/flags"
-	"github.com/luxfi/cli/pkg/application"
-	"github.com/luxfi/cli/pkg/localnet"
-	"github.com/luxfi/cli/pkg/utils"
-	"github.com/luxfi/cli/pkg/ux"
-	"github.com/luxfi/constants"
-	sdkinfo "github.com/luxfi/sdk/info"
-	"github.com/luxfi/sdk/models"
-	sdkutils "github.com/luxfi/util"
+	"lux.network/cli/cmd/flags"
+	"lux.network/cli/pkg/application"
+	"lux.network/cli/pkg/localnet"
+	"lux.network/cli/pkg/utils"
+	"lux.network/cli/pkg/ux"
+	"lux.network/constants"
+	sdkinfo "lux.network/sdk/info"
+	"lux.network/sdk/models"
+	sdkutils "lux.network/util"
 )
 
 // NetworkOption represents a network type option.

@@ -13,8 +13,8 @@ import (
 	"path/filepath"
 	"syscall"
 
-	"github.com/luxfi/cli/pkg/kms"
-	"github.com/luxfi/cli/pkg/ux"
+	"lux.network/cli/pkg/kms"
+	"lux.network/cli/pkg/ux"
 	"github.com/spf13/cobra"
 )
 

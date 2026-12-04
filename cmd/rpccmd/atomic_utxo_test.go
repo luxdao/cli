@@ -6,10 +6,10 @@ package rpccmd
 import (
 	"testing"
 
-	"github.com/luxfi/ids"
-	"github.com/luxfi/util/wrappers"
-	"github.com/luxfi/utxo"
-	"github.com/luxfi/utxo/secp256k1fx"
+	"lux.network/ids"
+	"lux.network/util/wrappers"
+	"lux.network/utxo"
+	"lux.network/utxo/secp256k1fx"
 	"github.com/stretchr/testify/require"
 )
 

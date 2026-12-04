@@ -10,7 +10,7 @@ import (
 	"sort"
 	"time"
 
-	"github.com/luxfi/cli/pkg/ux"
+	"lux.network/cli/pkg/ux"
 	"github.com/spf13/cobra"
 	appsv1 "k8s.io/api/apps/v1"
 	metav1 "k8s.io/apimachinery/pkg/apis/meta/v1"

@@ -15,18 +15,18 @@ import (
 	"path/filepath"
 	"strings"
 
-	"github.com/luxfi/address"
-	"github.com/luxfi/constants"
-	"github.com/luxfi/crypto/cb58"
-	"github.com/luxfi/crypto/secp256k1"
-	"github.com/luxfi/go-bip32"
-	"github.com/luxfi/go-bip39"
-	"github.com/luxfi/ids"
-	"github.com/luxfi/proto/p/txs"
-	lux "github.com/luxfi/utxo"
-	"github.com/luxfi/utxo/secp256k1fx"
+	"lux.network/address"
+	"lux.network/constants"
+	"lux.network/crypto/cb58"
+	"lux.network/crypto/secp256k1"
+	"lux.network/go-bip32"
+	"lux.network/go-bip39"
+	"lux.network/ids"
+	"lux.network/proto/p/txs"
+	lux "lux.network/utxo"
+	"lux.network/utxo/secp256k1fx"
 
-	eth_crypto "github.com/luxfi/crypto"
+	eth_crypto "lux.network/crypto"
 )
 
 var (

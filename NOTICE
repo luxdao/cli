@@ -1,4 +1,4 @@
-cli (luxfi/cli)
+cli (lux.network/cli)
 Copyright (c) 2022-2025 Lux Industries Inc.
 
 This product includes software from avalanche-cli (https://github.com/ava-labs/avalanche-cli), licensed under BSD-3-Clause:

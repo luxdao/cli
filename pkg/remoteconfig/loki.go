@@ -4,7 +4,7 @@
 package remoteconfig
 
 import (
-	"github.com/luxfi/cli/pkg/utils"
+	"lux.network/cli/pkg/utils"
 )
 
 func LokiFoldersToCreate() []string {

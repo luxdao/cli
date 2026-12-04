@@ -13,9 +13,9 @@ import (
 	"golang.org/x/text/language"
 	"golang.org/x/text/message"
 
-	"github.com/luxfi/cli/pkg/route"
-	luxlog "github.com/luxfi/log"
-	"github.com/luxfi/netrunner/rpcpb"
+	"lux.network/cli/pkg/route"
+	luxlog "lux.network/log"
+	"lux.network/netrunner/rpcpb"
 	"github.com/olekukonko/tablewriter"
 )
 

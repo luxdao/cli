@@ -11,10 +11,10 @@ import (
 	"testing"
 	"time"
 
-	"github.com/luxfi/constants"
-	"github.com/luxfi/genesis/pkg/genesis"
-	"github.com/luxfi/ids"
-	"github.com/luxfi/sdk/models"
+	"lux.network/constants"
+	"lux.network/genesis/pkg/genesis"
+	"lux.network/ids"
+	"lux.network/sdk/models"
 	"github.com/stretchr/testify/require"
 )
 
@@ -1612,7 +1612,7 @@ func TestRequestURL(t *testing.T) {
 	}{
 		{
 			name:    "valid URL - GitHub",
-			url:     "https://github.com/luxfi/cli",
+			url:     "https://github.com/luxdao/cli",
 			wantErr: false,
 		},
 		{
@@ -1627,7 +1627,7 @@ func TestRequestURL(t *testing.T) {
 		},
 		{
 			name:    "invalid URL - 404 page",
-			url:     "https://github.com/luxfi/cli/blob/main/nonexistent-file.txt",
+			url:     "https://github.com/luxdao/cli/blob/main/nonexistent-file.txt",
 			wantErr: true,
 		},
 		{
@@ -1668,7 +1668,7 @@ func TestValidateURL(t *testing.T) {
 	}{
 		{
 			name:            "valid URL - GitHub",
-			url:             "https://github.com/luxfi/cli",
+			url:             "https://github.com/luxdao/cli",
 			checkConnection: false,
 			wantErr:         false,
 		},
@@ -1692,7 +1692,7 @@ func TestValidateURL(t *testing.T) {
 		},
 		{
 			name:            "invalid URL - 404 page",
-			url:             "https://github.com/luxfi/cli/blob/main/nonexistent-file.txt",
+			url:             "https://github.com/luxdao/cli/blob/main/nonexistent-file.txt",
 			checkConnection: true,
 			wantErr:         true,
 		},
@@ -1776,21 +1776,21 @@ func TestValidateRepoFile(t *testing.T) {
 	}{
 		{
 			name:    "valid repo, branch, and file",
-			repo:    "https://github.com/luxfi/cli",
+			repo:    "https://github.com/luxdao/cli",
 			branch:  "main",
 			file:    "README.md",
 			wantErr: false,
 		},
 		{
 			name:    "valid file path",
-			repo:    "https://github.com/luxfi/cli",
+			repo:    "https://github.com/luxdao/cli",
 			branch:  "main",
 			file:    "nonexistent-file.txt",
 			wantErr: false, // Function only validates path format, not existence
 		},
 		{
 			name:    "valid file path (repo/branch not validated)",
-			repo:    "https://github.com/luxfi/cli",
+			repo:    "https://github.com/luxdao/cli",
 			branch:  "nonexistent-branch",
 			file:    "README.md",
 			wantErr: false, // Function only validates file path, not repo/branch
@@ -1818,28 +1818,28 @@ func TestValidateRepoFile(t *testing.T) {
 		},
 		{
 			name:    "valid file path (branch not validated)",
-			repo:    "https://github.com/luxfi/cli",
+			repo:    "https://github.com/luxdao/cli",
 			branch:  "",
 			file:    "README.md",
 			wantErr: false, // Function only validates file path
 		},
 		{
 			name:    "empty file path",
-			repo:    "https://github.com/luxfi/cli",
+			repo:    "https://github.com/luxdao/cli",
 			branch:  "main",
 			file:    "",
 			wantErr: true, // Empty file path should return error
 		},
 		{
 			name:    "file in subdirectory",
-			repo:    "https://github.com/luxfi/cli",
+			repo:    "https://github.com/luxdao/cli",
 			branch:  "main",
 			file:    "cmd/root.go",
 			wantErr: false,
 		},
 		{
 			name:    "absolute file path",
-			repo:    "https://github.com/luxfi/cli",
+			repo:    "https://github.com/luxdao/cli",
 			branch:  "main",
 			file:    "/etc/passwd",
 			wantErr: true, // Absolute paths should return error

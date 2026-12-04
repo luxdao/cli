@@ -7,7 +7,7 @@ import (
 	"strings"
 	"testing"
 
-	"github.com/luxfi/config/spec"
+	"lux.network/config/spec"
 )
 
 func TestLintConfig_ValidConfig(t *testing.T) {

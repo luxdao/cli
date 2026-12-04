@@ -11,8 +11,8 @@ import (
 	"testing"
 	"time"
 
-	"github.com/luxfi/constants"
-	"github.com/luxfi/sdk/models"
+	"lux.network/constants"
+	"lux.network/sdk/models"
 	"github.com/manifoldco/promptui"
 	"github.com/stretchr/testify/require"
 )
@@ -2907,9 +2907,9 @@ func TestCaptureGitURLWithMonkeyPatch(t *testing.T) {
 		{
 			name:        "valid URL with path",
 			promptStr:   "Enter Git URL:",
-			mockReturn:  "https://github.com/luxfi/cli.git",
+			mockReturn:  "https://github.com/luxdao/cli.git",
 			mockError:   nil,
-			expectedURL: "https://github.com/luxfi/cli.git",
+			expectedURL: "https://github.com/luxdao/cli.git",
 			expectError: false,
 		},
 		{
@@ -3518,7 +3518,7 @@ func TestCaptureRepoFileWithMonkeyPatch(t *testing.T) {
 		{
 			name:          "empty string - validation fails",
 			promptStr:     "Enter file path:",
-			repo:          "https://github.com/luxfi/cli",
+			repo:          "https://github.com/luxdao/cli",
 			branch:        "main",
 			mockReturn:    "",
 			mockError:     nil,
@@ -3528,7 +3528,7 @@ func TestCaptureRepoFileWithMonkeyPatch(t *testing.T) {
 		{
 			name:          "prompt error - user cancelled",
 			promptStr:     "Enter file path:",
-			repo:          "https://github.com/luxfi/cli",
+			repo:          "https://github.com/luxdao/cli",
 			branch:        "main",
 			mockReturn:    "",
 			mockError:     fmt.Errorf("user cancelled"),
@@ -3538,7 +3538,7 @@ func TestCaptureRepoFileWithMonkeyPatch(t *testing.T) {
 		{
 			name:          "prompt error - interrupt",
 			promptStr:     "Enter file path:",
-			repo:          "https://github.com/luxfi/cli",
+			repo:          "https://github.com/luxdao/cli",
 			branch:        "main",
 			mockReturn:    "",
 			mockError:     fmt.Errorf("interrupt"),
@@ -3548,7 +3548,7 @@ func TestCaptureRepoFileWithMonkeyPatch(t *testing.T) {
 		{
 			name:          "ValidateRepoFile fails then succeeds",
 			promptStr:     "Enter file path:",
-			repo:          "https://github.com/luxfi/cli",
+			repo:          "https://github.com/luxdao/cli",
 			branch:        "main",
 			mockReturn:    "README.md", // Final valid response
 			mockError:     nil,
@@ -3684,7 +3684,7 @@ func TestCaptureRepoBranchWithMonkeyPatch(t *testing.T) {
 		{
 			name:          "empty string - validation fails",
 			promptStr:     "Enter branch:",
-			repo:          "https://github.com/luxfi/cli",
+			repo:          "https://github.com/luxdao/cli",
 			mockReturn:    "",
 			mockError:     nil,
 			expectError:   true,
@@ -3693,7 +3693,7 @@ func TestCaptureRepoBranchWithMonkeyPatch(t *testing.T) {
 		{
 			name:          "prompt error - user cancelled",
 			promptStr:     "Enter branch:",
-			repo:          "https://github.com/luxfi/cli",
+			repo:          "https://github.com/luxdao/cli",
 			mockReturn:    "",
 			mockError:     fmt.Errorf("user cancelled"),
 			expectError:   true,
@@ -3702,7 +3702,7 @@ func TestCaptureRepoBranchWithMonkeyPatch(t *testing.T) {
 		{
 			name:          "prompt error - interrupt",
 			promptStr:     "Enter branch:",
-			repo:          "https://github.com/luxfi/cli",
+			repo:          "https://github.com/luxdao/cli",
 			mockReturn:    "",
 			mockError:     fmt.Errorf("interrupt"),
 			expectError:   true,
@@ -3711,7 +3711,7 @@ func TestCaptureRepoBranchWithMonkeyPatch(t *testing.T) {
 		{
 			name:          "ValidateRepoBranch fails then succeeds",
 			promptStr:     "Enter branch:",
-			repo:          "https://github.com/luxfi/cli",
+			repo:          "https://github.com/luxdao/cli",
 			mockReturn:    "main", // Final valid response
 			mockError:     nil,
 			expectError:   false,
@@ -3892,7 +3892,7 @@ func TestCaptureURLWithMonkeyPatch(t *testing.T) {
 			name:               "ValidateURL fails then succeeds",
 			promptStr:          "Enter URL:",
 			validateConnection: true,
-			mockReturn:         "https://github.com/luxfi/cli",
+			mockReturn:         "https://github.com/luxdao/cli",
 			mockError:          nil,
 			expectError:        false,
 			errorContains:      "",

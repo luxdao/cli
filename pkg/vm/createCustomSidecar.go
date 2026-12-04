@@ -4,8 +4,8 @@
 package vm
 
 import (
-	"github.com/luxfi/cli/pkg/application"
-	"github.com/luxfi/sdk/models"
+	"lux.network/cli/pkg/application"
+	"lux.network/sdk/models"
 )
 
 // CreateCustomSidecar creates a sidecar for custom VMs

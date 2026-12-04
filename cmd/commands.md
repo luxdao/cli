@@ -1111,7 +1111,7 @@ Reports:
   - Invalid value types (e.g., "abc" for a duration)
   - Deprecated keys (with replacement hints)
 
-Uses the authoritative flag spec from github.com/luxfi/config/spec,
+Uses the authoritative flag spec from lux.network/config/spec,
 which is generated from the node's source of truth.
 
 Example:
@@ -1247,7 +1247,7 @@ lux contract deploy l2 [flags]
 <a id="lux-contract-initValidatorManager"></a>
 ### lux contract initValidatorManager
 
-Initializes Proof of Authority(PoA) or Proof of Stake(PoS)Validator Manager contract on a Blockchain and sets up initial validator set on the Blockchain. For more info on Validator Manager, please head to https://github.com/luxfi/warp-contracts/tree/main/contracts/validator-manager
+Initializes Proof of Authority(PoA) or Proof of Stake(PoS)Validator Manager contract on a Blockchain and sets up initial validator set on the Blockchain. For more info on Validator Manager, please head to https://github.com/luxdao/warp-contracts/tree/main/contracts/validator-manager
 
 **Usage:**
 
@@ -1439,7 +1439,7 @@ Hardhat, Foundry, and other Ethereum tooling.
 
 FHE Support:
   The T-Chain provides threshold homomorphic encryption for confidential
-  smart contracts. Use FHE precompiles at 0x0200...0080 or the @luxfi/fhe SDK.
+  smart contracts. Use FHE precompiles at 0x0200...0080 or the @luxdao/fhe SDK.
 
 DEX / D-Chain:
   The public default luxd does NOT include the DEX D-Chain. To launch the
@@ -4577,7 +4577,7 @@ lux network start [flags]
   -d, --devnet                     start devnet with 3 validators (port 9650)
       --import-chain-data string   path to import blockchain data from another chain into C-Chain
       --k8s string                 deploy to Kubernetes cluster (use kubeconfig context name)
-      --k8s-image string           Docker image for K8s deployment (default "ghcr.io/luxfi/node:latest")
+      --k8s-image string           Docker image for K8s deployment (default "oci.hanzo.ai/luxdao/node:latest")
   -l, --local                      start 3-node localnet on K8s (operator-native, light mnemonic)
   -m, --mainnet                    start mainnet with 3 validators (port 9630)
       --node-path string           path to local luxd binary (overrides --node-version)
@@ -4759,7 +4759,7 @@ EXAMPLES:
   lux node deploy --testnet --set image.tag=luxd-v1.23.15
 
   # Zero-downtime upgrade (partition-based, per-pod health checks)
-  lux node upgrade --mainnet --image ghcr.io/luxfi/node:v1.23.6
+  lux node upgrade --mainnet --image oci.hanzo.ai/luxdao/node:v1.23.6
 
   # Check status
   lux node status --mainnet
@@ -5005,9 +5005,9 @@ PROCESS:
   6. If any pod fails health check, stops and prints rollback command
 
 EXAMPLES:
-  lux node upgrade --mainnet --image ghcr.io/luxfi/node:v1.23.5
-  lux node upgrade --testnet --image ghcr.io/luxfi/node:v1.23.5 --stability-wait 60s
-  lux node upgrade --devnet --image ghcr.io/luxfi/node:v1.23.5 --dry-run
+  lux node upgrade --mainnet --image oci.hanzo.ai/luxdao/node:v1.23.5
+  lux node upgrade --testnet --image oci.hanzo.ai/luxdao/node:v1.23.5 --stability-wait 60s
+  lux node upgrade --devnet --image oci.hanzo.ai/luxdao/node:v1.23.5 --dry-run
 
 **Usage:**
 
@@ -5811,8 +5811,8 @@ to ~/.lux/plugins/packages/<org>/<name>/<version>/.
 Package format: <org>/<name> or <org>/<name>@<version>
 
 Examples:
-  lux vm install luxfi/evm           # Install latest
-  lux vm install luxfi/evm@v1.0.0    # Install specific version
+  lux vm install lux.network/evm           # Install latest
+  lux vm install lux.network/evm@v1.0.0    # Install specific version
   lux vm install myuser/myvm         # Install from any org
 
 **Usage:**
@@ -5835,13 +5835,13 @@ Link a local VM binary to the plugins directory for development.
 Creates a proper package entry and VMID symlink for a locally built VM binary.
 Use this during development to test local builds with the node.
 
-Package format: <org>/<name> (e.g., luxfi/evm, myuser/myvm)
+Package format: <org>/<name> (e.g., lux.network/evm, myuser/myvm)
 
 The binary must exist and be executable.
 
 Examples:
-  lux vm link luxfi/evm ~/work/lux/evm/build/evm
-  lux vm link luxfi/evm ~/work/lux/evm/build/evm --version v1.2.3-dev
+  lux vm link lux.network/evm ~/work/lux/evm/build/evm
+  lux vm link lux.network/evm ~/work/lux/evm/build/evm --version v1.2.3-dev
   lux vm link myuser/myvm /path/to/myvm/build/myvm
 
 **Usage:**

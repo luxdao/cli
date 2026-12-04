@@ -4,9 +4,9 @@
 package precompiles
 
 import (
-	luxcommon "github.com/luxfi/crypto/common"
-	"github.com/luxfi/ids"
-	"github.com/luxfi/sdk/contract"
+	luxcommon "lux.network/crypto/common"
+	"lux.network/ids"
+	"lux.network/sdk/contract"
 )
 
 func WarpPrecompileGetBlockchainID(

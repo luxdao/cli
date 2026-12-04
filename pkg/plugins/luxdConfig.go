@@ -10,10 +10,10 @@ import (
 	"os"
 	"strings"
 
-	"github.com/luxfi/cli/pkg/application"
-	"github.com/luxfi/cli/pkg/ux"
-	"github.com/luxfi/constants"
-	"github.com/luxfi/sdk/models"
+	"lux.network/cli/pkg/application"
+	"lux.network/cli/pkg/ux"
+	"lux.network/constants"
+	"lux.network/sdk/models"
 )
 
 // Edits an Luxgo config file or creates one if it doesn't exist. Contains prompts unless forceWrite is set to true.

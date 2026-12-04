@@ -11,8 +11,8 @@ import (
 	"path/filepath"
 	"strings"
 
-	"github.com/luxfi/cli/pkg/route"
-	"github.com/luxfi/constants"
+	"lux.network/cli/pkg/route"
+	"lux.network/constants"
 	"github.com/spf13/cobra"
 )
 

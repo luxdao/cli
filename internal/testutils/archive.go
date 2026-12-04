@@ -14,7 +14,7 @@ import (
 	"strings"
 	"testing"
 
-	"github.com/luxfi/filesystem/perms"
+	"lux.network/filesystem/perms"
 	"github.com/stretchr/testify/require"
 )
 

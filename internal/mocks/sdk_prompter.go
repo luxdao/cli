@@ -7,10 +7,10 @@ import (
 	"net/url"
 	"time"
 
-	"github.com/luxfi/crypto"
-	"github.com/luxfi/ids"
-	"github.com/luxfi/sdk/models"
-	"github.com/luxfi/sdk/prompts"
+	"lux.network/crypto"
+	"lux.network/ids"
+	"lux.network/sdk/models"
+	"lux.network/sdk/prompts"
 	"github.com/stretchr/testify/mock"
 )
 

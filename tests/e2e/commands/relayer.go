@@ -4,7 +4,7 @@
 package commands
 
 import (
-	"github.com/luxfi/cli/tests/e2e/utils"
+	"lux.network/cli/tests/e2e/utils"
 )
 
 /* #nosec G204 */

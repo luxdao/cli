@@ -9,11 +9,11 @@ import (
 	"math"
 	"time"
 
-	"github.com/luxfi/cli/pkg/application"
-	"github.com/luxfi/cli/pkg/models"
-	"github.com/luxfi/cli/pkg/ux"
-	"github.com/luxfi/proto/p/reward"
-	"github.com/luxfi/sdk/prompts"
+	"lux.network/cli/pkg/application"
+	"lux.network/cli/pkg/models"
+	"lux.network/cli/pkg/ux"
+	"lux.network/proto/p/reward"
+	"lux.network/sdk/prompts"
 )
 
 // default elastic config parameter values are from

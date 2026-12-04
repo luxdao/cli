@@ -10,7 +10,7 @@ import (
 	"os"
 	"time"
 
-	"github.com/luxfi/constants"
+	"lux.network/constants"
 )
 
 // timedFunction executes a function and returns its result with error

@@ -7,9 +7,9 @@ import (
 	"os"
 	"path/filepath"
 
-	"github.com/luxfi/sdk/models"
+	"lux.network/sdk/models"
 
-	"github.com/luxfi/cli/pkg/application"
+	"lux.network/cli/pkg/application"
 )
 
 const oldEVM = "EVM"

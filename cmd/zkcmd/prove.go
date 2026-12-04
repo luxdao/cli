@@ -94,5 +94,5 @@ func generateProof(scheme, circuitPath, witnessPath, srsPath, outputPath string)
 	return fmt.Errorf("%s proof generation not yet implemented\n\n"+
 		"This will use gnark to generate proofs locally from the ceremony SRS.\n"+
 		"The resulting proof can be verified on Z-Chain or off-chain.\n\n"+
-		"Track progress: https://github.com/luxfi/node/issues?q=zkvm+prover", scheme)
+		"Track progress: https://github.com/luxdao/node/issues?q=zkvm+prover", scheme)
 }

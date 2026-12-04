@@ -11,8 +11,8 @@ import (
 	"context"
 	"time"
 
-	"github.com/luxfi/cli/pkg/network"
-	"github.com/luxfi/cli/pkg/ux"
+	"lux.network/cli/pkg/network"
+	"lux.network/cli/pkg/ux"
 	"github.com/spf13/cobra"
 )
 

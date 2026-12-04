@@ -4,12 +4,12 @@
 package signatureaggregator
 
 import (
-	"github.com/luxfi/cli/pkg/application"
-	luxlog "github.com/luxfi/log"
-	"github.com/luxfi/log/level"
-	"github.com/luxfi/sdk/models"
-	sdkwarp "github.com/luxfi/sdk/warp"
-	"github.com/luxfi/warp"
+	"lux.network/cli/pkg/application"
+	luxlog "lux.network/log"
+	"lux.network/log/level"
+	"lux.network/sdk/models"
+	sdkwarp "lux.network/sdk/warp"
+	"lux.network/warp"
 	"go.uber.org/zap"
 )
 

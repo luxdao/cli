@@ -10,7 +10,7 @@ import (
 	"os/exec"
 	"strings"
 
-	"github.com/luxfi/cli/pkg/ux"
+	"lux.network/cli/pkg/ux"
 	"github.com/spf13/cobra"
 )
 

@@ -7,9 +7,9 @@ import (
 	"fmt"
 	"os"
 
-	"github.com/luxfi/cli/tests/e2e/commands"
-	"github.com/luxfi/cli/tests/e2e/utils"
-	"github.com/luxfi/constants"
+	"lux.network/cli/tests/e2e/commands"
+	"lux.network/cli/tests/e2e/utils"
+	"lux.network/constants"
 	ginkgo "github.com/onsi/ginkgo/v2"
 	"github.com/onsi/gomega"
 )

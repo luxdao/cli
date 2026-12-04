@@ -6,7 +6,7 @@ package zkcmd
 import (
 	"fmt"
 
-	"github.com/luxfi/cli/pkg/route"
+	"lux.network/cli/pkg/route"
 	"github.com/spf13/cobra"
 )
 
@@ -92,7 +92,7 @@ func verifyProof(scheme, rpc, proofPath, vkPath, inputsPath string) error {
 	return fmt.Errorf(
 		"Z-Chain %s verifier precompile call not yet implemented (rpc: %s)\n\n"+
 			"The Z-Chain exposes verifier precompiles for on-chain proof verification.\n"+
-			"Track progress: https://github.com/luxfi/node/issues?q=zkvm+verifier",
+			"Track progress: https://github.com/luxdao/node/issues?q=zkvm+verifier",
 		scheme, rpc,
 	)
 }

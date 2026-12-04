@@ -6,12 +6,12 @@ package validatorcmd
 import (
 	"fmt"
 
-	"github.com/luxfi/cli/pkg/cobrautils"
-	"github.com/luxfi/cli/pkg/networkoptions"
-	"github.com/luxfi/cli/pkg/ux"
-	"github.com/luxfi/constants"
-	"github.com/luxfi/sdk/contract"
-	"github.com/luxfi/sdk/validator"
+	"lux.network/cli/pkg/cobrautils"
+	"lux.network/cli/pkg/networkoptions"
+	"lux.network/cli/pkg/ux"
+	"lux.network/constants"
+	"lux.network/sdk/contract"
+	"lux.network/sdk/validator"
 
 	"github.com/spf13/cobra"
 )

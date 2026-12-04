@@ -7,9 +7,9 @@ import (
 	"context"
 	"fmt"
 
-	"github.com/luxfi/ids"
-	"github.com/luxfi/sdk/models"
-	platformvm "github.com/luxfi/sdk/platformvm"
+	"lux.network/ids"
+	"lux.network/sdk/models"
+	platformvm "lux.network/sdk/platformvm"
 )
 
 // GetNetworkBalance returns the balance of an address on the P-chain

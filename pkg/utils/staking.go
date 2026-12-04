@@ -14,16 +14,16 @@ import (
 	"path/filepath"
 	"time"
 
-	"github.com/luxfi/cli/pkg/route"
-	"github.com/luxfi/constants"
-	"github.com/luxfi/crypto/bls"
-	"github.com/luxfi/crypto/bls/signer/localsigner"
-	"github.com/luxfi/crypto/mldsa"
-	"github.com/luxfi/crypto/secp256k1"
-	evmclient "github.com/luxfi/evm/plugin/evm/client"
-	"github.com/luxfi/ids"
-	"github.com/luxfi/sdk/platformvm"
-	luxtls "github.com/luxfi/tls"
+	"lux.network/cli/pkg/route"
+	"lux.network/constants"
+	"lux.network/crypto/bls"
+	"lux.network/crypto/bls/signer/localsigner"
+	"lux.network/crypto/mldsa"
+	"lux.network/crypto/secp256k1"
+	evmclient "lux.network/evm/plugin/evm/client"
+	"lux.network/ids"
+	"lux.network/sdk/platformvm"
+	luxtls "lux.network/tls"
 )
 
 // SplitRPCURI parses a chain's RPC URL, such as the C-Chain's at

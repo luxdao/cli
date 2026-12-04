@@ -9,8 +9,8 @@ import (
 
 	"github.com/btcsuite/btcd/btcutil/hdkeychain"
 	"github.com/btcsuite/btcd/chaincfg"
-	"github.com/luxfi/crypto"
-	"github.com/luxfi/go-bip39"
+	"lux.network/crypto"
+	"lux.network/go-bip39"
 )
 
 func TestDerive(t *testing.T) {

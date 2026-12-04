@@ -8,8 +8,8 @@ import (
 	"encoding/hex"
 	"fmt"
 
-	"github.com/luxfi/cli/pkg/application"
-	"github.com/luxfi/warp/types"
+	"lux.network/cli/pkg/application"
+	"lux.network/warp/types"
 	"github.com/spf13/cobra"
 )
 

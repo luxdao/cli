@@ -9,7 +9,7 @@ import (
 	"fmt"
 	"time"
 
-	"github.com/luxfi/cli/pkg/ux"
+	"lux.network/cli/pkg/ux"
 	"github.com/spf13/cobra"
 	appsv1 "k8s.io/api/apps/v1"
 	metav1 "k8s.io/apimachinery/pkg/apis/meta/v1"
@@ -46,9 +46,9 @@ PROCESS:
   6. If any pod fails health check, stops and prints rollback command
 
 EXAMPLES:
-  lux node upgrade --mainnet --image ghcr.io/luxfi/node:v1.23.5
-  lux node upgrade --testnet --image ghcr.io/luxfi/node:v1.23.5 --stability-wait 60s
-  lux node upgrade --devnet --image ghcr.io/luxfi/node:v1.23.5 --dry-run`,
+  lux node upgrade --mainnet --image oci.hanzo.ai/luxdao/node:v1.23.5
+  lux node upgrade --testnet --image oci.hanzo.ai/luxdao/node:v1.23.5 --stability-wait 60s
+  lux node upgrade --devnet --image oci.hanzo.ai/luxdao/node:v1.23.5 --dry-run`,
 		RunE: runUpgrade,
 	}
 
@@ -237,7 +237,7 @@ func patchEvmInitContainer(ctx context.Context, client *kubernetes.Clientset, na
 		return err
 	}
 
-	pluginURL := fmt.Sprintf("https://github.com/luxfi/evm/releases/download/%s/evm-plugin-linux-amd64", evmVersion)
+	pluginURL := fmt.Sprintf("https://github.com/luxdao/evm/releases/download/%s/evm-plugin-linux-amd64", evmVersion)
 	for i, ic := range sts.Spec.Template.Spec.InitContainers {
 		if ic.Name == "init-plugins" {
 			sts.Spec.Template.Spec.InitContainers[i].Args = []string{

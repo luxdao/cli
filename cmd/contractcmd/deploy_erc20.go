@@ -6,15 +6,15 @@ package contractcmd
 import (
 	"math/big"
 
-	"github.com/luxfi/cli/pkg/cobrautils"
-	"github.com/luxfi/cli/pkg/networkoptions"
-	cliprompts "github.com/luxfi/cli/pkg/prompts"
-	"github.com/luxfi/cli/pkg/ux"
-	"github.com/luxfi/crypto"
-	"github.com/luxfi/geth/common"
-	luxlog "github.com/luxfi/log"
-	"github.com/luxfi/sdk/contract"
-	"github.com/luxfi/sdk/prompts"
+	"lux.network/cli/pkg/cobrautils"
+	"lux.network/cli/pkg/networkoptions"
+	cliprompts "lux.network/cli/pkg/prompts"
+	"lux.network/cli/pkg/ux"
+	"lux.network/crypto"
+	"lux.network/geth/common"
+	luxlog "lux.network/log"
+	"lux.network/sdk/contract"
+	"lux.network/sdk/prompts"
 
 	"github.com/spf13/cobra"
 )

@@ -4,7 +4,7 @@
 package flags
 
 import (
-	"github.com/luxfi/constants"
+	"lux.network/constants"
 	"github.com/spf13/cobra"
 	"github.com/spf13/pflag"
 )

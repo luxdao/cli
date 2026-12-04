@@ -3,7 +3,7 @@
 package mocks
 
 import (
-	application "github.com/luxfi/cli/pkg/application"
+	application "lux.network/cli/pkg/application"
 
 	mock "github.com/stretchr/testify/mock"
 )

@@ -10,8 +10,8 @@ import (
 	"testing"
 	"time"
 
-	"github.com/luxfi/config"
-	"github.com/luxfi/constants"
+	"lux.network/config"
+	"lux.network/constants"
 	"github.com/stretchr/testify/require"
 )
 

@@ -6,10 +6,10 @@ package dependencies
 import (
 	"testing"
 
-	"github.com/luxfi/cli/internal/mocks"
-	"github.com/luxfi/cli/pkg/application"
-	"github.com/luxfi/constants"
-	"github.com/luxfi/sdk/models"
+	"lux.network/cli/internal/mocks"
+	"lux.network/cli/pkg/application"
+	"lux.network/constants"
+	"lux.network/sdk/models"
 	"github.com/stretchr/testify/mock"
 	"github.com/stretchr/testify/require"
 )

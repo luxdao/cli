@@ -7,7 +7,7 @@ import (
 	_ "embed"
 	"math/big"
 
-	"github.com/luxfi/crypto"
+	"lux.network/crypto"
 )
 
 //go:embed contracts/bin/Token.bin

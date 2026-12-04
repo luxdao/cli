@@ -4,7 +4,7 @@
 package contractcmd
 
 import (
-	"github.com/luxfi/cli/pkg/cobrautils"
+	"lux.network/cli/pkg/cobrautils"
 	"github.com/spf13/cobra"
 )
 

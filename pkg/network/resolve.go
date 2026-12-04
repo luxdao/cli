@@ -6,7 +6,7 @@ import (
 	"path/filepath"
 	"strings"
 
-	"github.com/luxfi/cli/pkg/route"
+	"lux.network/cli/pkg/route"
 )
 
 // Resolve maps "name/env" to a fully-expanded Profile via the

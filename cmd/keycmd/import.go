@@ -7,8 +7,8 @@ import (
 	"fmt"
 	"strings"
 
-	"github.com/luxfi/cli/pkg/key"
-	"github.com/luxfi/cli/pkg/ux"
+	"lux.network/cli/pkg/key"
+	"lux.network/cli/pkg/ux"
 	"github.com/spf13/cobra"
 )
 

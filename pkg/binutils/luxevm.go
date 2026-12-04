@@ -8,8 +8,8 @@ import (
 	"path/filepath"
 	"runtime"
 
-	"github.com/luxfi/cli/pkg/application"
-	"github.com/luxfi/constants"
+	"lux.network/cli/pkg/application"
+	"lux.network/constants"
 )
 
 // SetupEVM downloads and installs the EVM binary.

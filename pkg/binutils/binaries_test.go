@@ -8,8 +8,8 @@ import (
 	"path/filepath"
 	"testing"
 
-	"github.com/luxfi/cli/internal/testutils"
-	"github.com/luxfi/constants"
+	"lux.network/cli/internal/testutils"
+	"lux.network/constants"
 	"github.com/stretchr/testify/require"
 )
 

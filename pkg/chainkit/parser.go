@@ -82,7 +82,7 @@ func (c *ChainConfig) applyDefaults() error {
 
 	// Service defaults
 	if c.Services.Node.Image == "" {
-		c.Services.Node.Image = "ghcr.io/luxfi/node"
+		c.Services.Node.Image = "oci.hanzo.ai/luxdao/node"
 	}
 	if c.Services.Node.StorageSize == "" {
 		c.Services.Node.StorageSize = "100Gi"
@@ -103,7 +103,7 @@ func (c *ChainConfig) applyDefaults() error {
 		c.Services.Indexer.PollInterval = 2
 	}
 	if c.Services.Explorer.Image == "" {
-		c.Services.Explorer.Image = "ghcr.io/luxfi/explore"
+		c.Services.Explorer.Image = "oci.hanzo.ai/luxdao/explore"
 	}
 	if c.Services.Explorer.Replicas == 0 {
 		c.Services.Explorer.Replicas = 1

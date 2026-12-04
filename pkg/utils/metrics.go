@@ -14,9 +14,9 @@ import (
 	"runtime"
 	"strings"
 
-	"github.com/luxfi/cli/pkg/types"
+	"lux.network/cli/pkg/types"
 
-	"github.com/luxfi/cli/pkg/ux"
+	"lux.network/cli/pkg/ux"
 
 	insights "github.com/hanzoai/insights-go"
 	"github.com/spf13/cobra"

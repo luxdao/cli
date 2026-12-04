@@ -13,16 +13,16 @@ import (
 	"strings"
 	"time"
 
-	"github.com/luxfi/cli/pkg/application"
-	"github.com/luxfi/cli/pkg/binutils"
-	"github.com/luxfi/cli/pkg/chain"
-	"github.com/luxfi/cli/pkg/key"
-	"github.com/luxfi/cli/pkg/route"
-	"github.com/luxfi/cli/pkg/ux"
-	"github.com/luxfi/constants"
-	"github.com/luxfi/netrunner/client"
-	"github.com/luxfi/netrunner/server"
-	"github.com/luxfi/sdk/profiles"
+	"lux.network/cli/pkg/application"
+	"lux.network/cli/pkg/binutils"
+	"lux.network/cli/pkg/chain"
+	"lux.network/cli/pkg/key"
+	"lux.network/cli/pkg/route"
+	"lux.network/cli/pkg/ux"
+	"lux.network/constants"
+	"lux.network/netrunner/client"
+	"lux.network/netrunner/server"
+	"lux.network/sdk/profiles"
 	"github.com/spf13/cobra"
 	"github.com/spf13/viper"
 )
@@ -309,7 +309,7 @@ TYPICAL WORKFLOW:
 
 	// K8s deployment flags
 	cmd.Flags().StringVar(&k8sCluster, "k8s", "", "deploy to Kubernetes cluster (use kubeconfig context name)")
-	cmd.Flags().StringVar(&k8sImage, "k8s-image", "ghcr.io/luxfi/node:latest", "Docker image for K8s deployment")
+	cmd.Flags().StringVar(&k8sImage, "k8s-image", "oci.hanzo.ai/luxdao/node:latest", "Docker image for K8s deployment")
 
 	return cmd
 }
@@ -559,7 +559,7 @@ func startPublicNetwork(cfg networkConfig) error {
 	startCtx, startCancel := context.WithTimeout(context.Background(), 10*time.Minute)
 	defer startCancel()
 
-	ux.Logger.PrintToUser("Starting network with genesis from luxfi/genesis package...")
+	ux.Logger.PrintToUser("Starting network with genesis from lux.network/genesis package...")
 	ux.Logger.PrintToUser("Using luxd binary: %s", localNodePath)
 	ux.Logger.PrintToUser("Root data directory: %s", rootDataDir)
 

@@ -15,10 +15,10 @@ import (
 	"sync"
 	"time"
 
-	"github.com/luxfi/cli/pkg/binutils"
-	"github.com/luxfi/cli/pkg/route"
-	"github.com/luxfi/cli/pkg/ux"
-	"github.com/luxfi/netrunner/server"
+	"lux.network/cli/pkg/binutils"
+	"lux.network/cli/pkg/route"
+	"lux.network/cli/pkg/ux"
+	"lux.network/netrunner/server"
 	"github.com/spf13/cobra"
 	"golang.org/x/term"
 )

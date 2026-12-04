@@ -14,14 +14,14 @@ import (
 
 	"github.com/btcsuite/btcd/btcutil/hdkeychain"
 	"github.com/btcsuite/btcd/chaincfg"
-	"github.com/luxfi/crypto"
-	"github.com/luxfi/geth/accounts/abi"
-	"github.com/luxfi/geth/accounts/abi/bind"
-	"github.com/luxfi/geth/common"
-	"github.com/luxfi/geth/core/types"
-	"github.com/luxfi/geth/ethclient"
-	"github.com/luxfi/go-bip39"
-	"github.com/luxfi/kms/pkg/mnemonic"
+	"lux.network/crypto"
+	"lux.network/geth/accounts/abi"
+	"lux.network/geth/accounts/abi/bind"
+	"lux.network/geth/common"
+	"lux.network/geth/core/types"
+	"lux.network/geth/ethclient"
+	"lux.network/go-bip39"
+	"lux.network/kms/pkg/mnemonic"
 )
 
 // ABI strings for contract interactions

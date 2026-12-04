@@ -13,12 +13,12 @@ import (
 	"strconv"
 	"strings"
 
-	"github.com/luxfi/cli/pkg/prompts"
-	"github.com/luxfi/cli/pkg/ux"
-	"github.com/luxfi/cli/pkg/vm"
-	"github.com/luxfi/constants"
-	"github.com/luxfi/evm/core"
-	"github.com/luxfi/sdk/models"
+	"lux.network/cli/pkg/prompts"
+	"lux.network/cli/pkg/ux"
+	"lux.network/cli/pkg/vm"
+	"lux.network/constants"
+	"lux.network/evm/core"
+	"lux.network/sdk/models"
 	"github.com/spf13/cobra"
 )
 

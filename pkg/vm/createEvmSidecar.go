@@ -4,8 +4,8 @@
 package vm
 
 import (
-	"github.com/luxfi/cli/pkg/application"
-	"github.com/luxfi/sdk/models"
+	"lux.network/cli/pkg/application"
+	"lux.network/sdk/models"
 )
 
 // CreateEvmSidecar creates a sidecar for EVM-based blockchains

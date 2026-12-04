@@ -6,7 +6,7 @@ package models
 import (
 	"testing"
 
-	"github.com/luxfi/netrunner/utils"
+	"lux.network/netrunner/utils"
 	"github.com/stretchr/testify/require"
 )
 

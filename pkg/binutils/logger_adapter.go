@@ -4,10 +4,10 @@
 package binutils
 
 import (
-	"github.com/luxfi/log"
+	"lux.network/log"
 )
 
-// NewLoggerAdapter returns the logger directly since luxfi/log.Logger already implements the interface
+// NewLoggerAdapter returns the logger directly since lux.network/log.Logger already implements the interface
 func NewLoggerAdapter(logger log.Logger) log.Logger {
 	return logger
 }

@@ -11,8 +11,8 @@ import (
 	"slices"
 	"strings"
 
-	"github.com/luxfi/constants"
-	"github.com/luxfi/util"
+	"lux.network/constants"
+	"lux.network/util"
 
 	"golang.org/x/crypto/ssh/agent"
 )

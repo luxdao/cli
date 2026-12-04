@@ -9,9 +9,9 @@ import (
 	"os/exec"
 	"path/filepath"
 
-	"github.com/luxfi/cli/pkg/application"
-	"github.com/luxfi/cli/pkg/utils"
-	"github.com/luxfi/constants"
+	"lux.network/cli/pkg/application"
+	"lux.network/cli/pkg/utils"
+	"lux.network/constants"
 )
 
 func RepoDir(

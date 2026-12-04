@@ -9,11 +9,11 @@ import (
 	"strings"
 	"time"
 
-	"github.com/luxfi/cli/pkg/chain"
-	"github.com/luxfi/cli/tests/e2e/commands"
-	"github.com/luxfi/cli/tests/e2e/utils"
-	"github.com/luxfi/ids"
-	luxlog "github.com/luxfi/log"
+	"lux.network/cli/pkg/chain"
+	"lux.network/cli/tests/e2e/commands"
+	"lux.network/cli/tests/e2e/utils"
+	"lux.network/ids"
+	luxlog "lux.network/log"
 	ginkgo "github.com/onsi/ginkgo/v2"
 	"github.com/onsi/gomega"
 )

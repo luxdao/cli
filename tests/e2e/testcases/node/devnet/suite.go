@@ -12,9 +12,9 @@ import (
 	"regexp"
 	"time"
 
-	"github.com/luxfi/cli/tests/e2e/commands"
-	"github.com/luxfi/constants"
-	"github.com/luxfi/sdk/models"
+	"lux.network/cli/tests/e2e/commands"
+	"lux.network/constants"
+	"lux.network/sdk/models"
 	ginkgo "github.com/onsi/ginkgo/v2"
 	"github.com/onsi/gomega"
 	"github.com/pborman/ansi"

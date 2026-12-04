@@ -18,7 +18,7 @@ import (
 	"sync"
 	"time"
 
-	"github.com/luxfi/constants"
+	"lux.network/constants"
 	"github.com/melbahja/goph"
 	"golang.org/x/crypto/ssh"
 )

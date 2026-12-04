@@ -4,8 +4,8 @@
 package flags
 
 import (
-	"github.com/luxfi/cli/pkg/application"
-	"github.com/luxfi/sdk/prompts"
+	"lux.network/cli/pkg/application"
+	"lux.network/sdk/prompts"
 	"github.com/spf13/cobra"
 )
 

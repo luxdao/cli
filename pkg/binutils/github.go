@@ -6,7 +6,7 @@ package binutils
 import (
 	"fmt"
 
-	"github.com/luxfi/constants"
+	"lux.network/constants"
 )
 
 const (

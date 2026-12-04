@@ -8,9 +8,9 @@ import (
 	"fmt"
 	"os"
 
-	"github.com/luxfi/cli/pkg/application"
-	"github.com/luxfi/cli/pkg/binutils"
-	"github.com/luxfi/constants"
+	"lux.network/cli/pkg/application"
+	"lux.network/cli/pkg/binutils"
+	"lux.network/constants"
 	"github.com/spf13/cobra"
 )
 

@@ -11,7 +11,7 @@ import (
 	"regexp"
 	"strings"
 
-	"github.com/luxfi/cli/pkg/ux"
+	"lux.network/cli/pkg/ux"
 )
 
 const (

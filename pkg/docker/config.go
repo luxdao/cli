@@ -8,10 +8,10 @@ import (
 	"path/filepath"
 	"strings"
 
-	"github.com/luxfi/cli/pkg/remoteconfig"
-	"github.com/luxfi/cli/pkg/utils"
-	"github.com/luxfi/constants"
-	"github.com/luxfi/sdk/models"
+	"lux.network/cli/pkg/remoteconfig"
+	"lux.network/cli/pkg/utils"
+	"lux.network/constants"
+	"lux.network/sdk/models"
 )
 
 // LuxdConfigOptions contains configuration options for Luxd node.

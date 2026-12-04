@@ -7,8 +7,8 @@ package migrations
 import (
 	"fmt"
 
-	"github.com/luxfi/cli/pkg/application"
-	"github.com/luxfi/cli/pkg/ux"
+	"lux.network/cli/pkg/application"
+	"lux.network/cli/pkg/ux"
 )
 
 type migrationFunc func(*application.Lux, *migrationRunner) error

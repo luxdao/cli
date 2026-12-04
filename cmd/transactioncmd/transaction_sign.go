@@ -6,13 +6,13 @@ package transactioncmd
 import (
 	"errors"
 
-	"github.com/luxfi/cli/pkg/chain"
-	keychainpkg "github.com/luxfi/cli/pkg/keychain"
-	"github.com/luxfi/cli/pkg/prompts"
-	"github.com/luxfi/cli/pkg/txutils"
-	"github.com/luxfi/cli/pkg/ux"
-	"github.com/luxfi/ids"
-	"github.com/luxfi/sdk/models"
+	"lux.network/cli/pkg/chain"
+	keychainpkg "lux.network/cli/pkg/keychain"
+	"lux.network/cli/pkg/prompts"
+	"lux.network/cli/pkg/txutils"
+	"lux.network/cli/pkg/ux"
+	"lux.network/ids"
+	"lux.network/sdk/models"
 	"github.com/spf13/cobra"
 )
 

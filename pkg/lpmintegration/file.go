@@ -9,7 +9,7 @@ import (
 	"path/filepath"
 	"strings"
 
-	"github.com/luxfi/cli/pkg/application"
+	"lux.network/cli/pkg/application"
 	"gopkg.in/yaml.v3"
 )
 

@@ -7,9 +7,9 @@ import (
 	"os"
 
 	"github.com/go-git/go-git/v5/plumbing/transport/http"
-	"github.com/luxfi/cli/pkg/application"
-	"github.com/luxfi/constants"
-	"github.com/luxfi/sdk/lpm"
+	"lux.network/cli/pkg/application"
+	"lux.network/constants"
+	"lux.network/sdk/lpm"
 	"github.com/spf13/viper"
 	"gopkg.in/yaml.v2"
 )

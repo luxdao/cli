@@ -18,9 +18,9 @@ import (
 	"sync"
 	"time"
 
-	"github.com/luxfi/crypto/mlkem"
-	"github.com/luxfi/crypto/threshold"
-	_ "github.com/luxfi/threshold/scheme/bls" // register BLS scheme (one registry, crypto/threshold)
+	"lux.network/crypto/mlkem"
+	"lux.network/crypto/threshold"
+	_ "lux.network/threshold/scheme/bls" // register BLS scheme (one registry, crypto/threshold)
 )
 
 // BackendKChain is the K-Chain distributed secrets backend type.

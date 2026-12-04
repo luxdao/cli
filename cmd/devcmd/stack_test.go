@@ -273,7 +273,7 @@ func TestValidateStackConfig_RejectsInjections(t *testing.T) {
 			Chains: 2,
 			Apps: []AppEntry{
 				{Name: "luxd", PortBase: 9650, Enabled: true},
-				{Name: "explorer", PortBase: 3001, Enabled: true, Binary: "ghcr.io/luxfi/explorer:local"},
+				{Name: "explorer", PortBase: 3001, Enabled: true, Binary: "oci.hanzo.ai/luxdao/explorer:local"},
 			},
 		}
 	}
@@ -296,7 +296,7 @@ func TestValidateStackConfig_RejectsInjections(t *testing.T) {
 		{"port base 65536", func(c *StackConfig) { c.Apps[0].PortBase = 65536 }, true},
 		{"port overflow with --chains", func(c *StackConfig) { c.Chains = 32; c.Apps[0].PortBase = 65000 }, true},
 		{"binary shell injection semicolon", func(c *StackConfig) {
-			c.Apps[1].Binary = "ghcr.io/luxfi/explorer:local; rm -rf /"
+			c.Apps[1].Binary = "oci.hanzo.ai/luxdao/explorer:local; rm -rf /"
 		}, true},
 		{"binary shell injection backtick", func(c *StackConfig) {
 			c.Apps[1].Binary = "ghcr.io/x:`id`"

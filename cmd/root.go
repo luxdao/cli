@@ -12,56 +12,56 @@ import (
 	"strings"
 	"time"
 
-	"github.com/luxfi/cli/cmd/ammcmd"
-	"github.com/luxfi/cli/cmd/configcmd"
-	"github.com/luxfi/log/level"
+	"lux.network/cli/cmd/ammcmd"
+	"lux.network/cli/cmd/configcmd"
+	"lux.network/log/level"
 
-	"github.com/luxfi/cli/cmd/backendcmd"
-	"github.com/luxfi/cli/cmd/callcmd"
-	"github.com/luxfi/cli/cmd/chaincmd"
-	"github.com/luxfi/cli/cmd/contractcmd"
-	"github.com/luxfi/cli/cmd/ctxcmd"
-	"github.com/luxfi/cli/cmd/cyclecmd"
-	"github.com/luxfi/cli/cmd/devcmd"
-	"github.com/luxfi/cli/cmd/downcmd"
-	"github.com/luxfi/cli/cmd/infocmd"
-	"github.com/luxfi/cli/cmd/explorecmd"
-	"github.com/luxfi/cli/cmd/dexcmd"
-	"github.com/luxfi/cli/cmd/gpucmd"
-	"github.com/luxfi/cli/cmd/keycmd"
-	"github.com/luxfi/cli/cmd/kmscmd"
-	"github.com/luxfi/cli/cmd/linkcmd"
-	"github.com/luxfi/cli/cmd/mcpcmd"
-	"github.com/luxfi/cli/cmd/mpccmd"
-	"github.com/luxfi/cli/cmd/netrunnercmd"
-	"github.com/luxfi/cli/cmd/networkcmd"
-	"github.com/luxfi/cli/cmd/nodecmd"
-	"github.com/luxfi/cli/cmd/primarycmd"
-	"github.com/luxfi/cli/cmd/pscmd"
-	"github.com/luxfi/cli/cmd/rpccmd"
-	"github.com/luxfi/cli/cmd/snapcmd"
-	"github.com/luxfi/cli/cmd/upcmd"
-	aicli "github.com/luxfi/ai/cli"
-	fhecli "github.com/luxfi/fhe/cli"
-	rtcli "github.com/luxfi/corona/cli"
-	tuicli "github.com/luxfi/tui/cli"
-	"github.com/luxfi/cli/cmd/selfcmd"
-	"github.com/luxfi/cli/cmd/snapshotcmd"
-	"github.com/luxfi/cli/cmd/updatecmd"
-	"github.com/luxfi/cli/cmd/validatorcmd"
-	"github.com/luxfi/cli/cmd/vmcmd"
-	"github.com/luxfi/cli/cmd/warpcmd"
-	"github.com/luxfi/cli/cmd/zkcmd"
-	"github.com/luxfi/cli/internal/migrations"
-	"github.com/luxfi/cli/pkg/application"
-	"github.com/luxfi/cli/pkg/config"
-	"github.com/luxfi/cli/pkg/lpmintegration"
-	"github.com/luxfi/cli/pkg/prompts"
-	"github.com/luxfi/cli/pkg/utils"
-	"github.com/luxfi/cli/pkg/ux"
-	"github.com/luxfi/constants"
-	"github.com/luxfi/filesystem/perms"
-	luxlog "github.com/luxfi/log"
+	"lux.network/cli/cmd/backendcmd"
+	"lux.network/cli/cmd/callcmd"
+	"lux.network/cli/cmd/chaincmd"
+	"lux.network/cli/cmd/contractcmd"
+	"lux.network/cli/cmd/ctxcmd"
+	"lux.network/cli/cmd/cyclecmd"
+	"lux.network/cli/cmd/devcmd"
+	"lux.network/cli/cmd/downcmd"
+	"lux.network/cli/cmd/infocmd"
+	"lux.network/cli/cmd/explorecmd"
+	"lux.network/cli/cmd/dexcmd"
+	"lux.network/cli/cmd/gpucmd"
+	"lux.network/cli/cmd/keycmd"
+	"lux.network/cli/cmd/kmscmd"
+	"lux.network/cli/cmd/linkcmd"
+	"lux.network/cli/cmd/mcpcmd"
+	"lux.network/cli/cmd/mpccmd"
+	"lux.network/cli/cmd/netrunnercmd"
+	"lux.network/cli/cmd/networkcmd"
+	"lux.network/cli/cmd/nodecmd"
+	"lux.network/cli/cmd/primarycmd"
+	"lux.network/cli/cmd/pscmd"
+	"lux.network/cli/cmd/rpccmd"
+	"lux.network/cli/cmd/snapcmd"
+	"lux.network/cli/cmd/upcmd"
+	aicli "lux.network/ai/cli"
+	fhecli "lux.network/fhe/cli"
+	rtcli "lux.network/corona/cli"
+	tuicli "lux.network/tui/cli"
+	"lux.network/cli/cmd/selfcmd"
+	"lux.network/cli/cmd/snapshotcmd"
+	"lux.network/cli/cmd/updatecmd"
+	"lux.network/cli/cmd/validatorcmd"
+	"lux.network/cli/cmd/vmcmd"
+	"lux.network/cli/cmd/warpcmd"
+	"lux.network/cli/cmd/zkcmd"
+	"lux.network/cli/internal/migrations"
+	"lux.network/cli/pkg/application"
+	"lux.network/cli/pkg/config"
+	"lux.network/cli/pkg/lpmintegration"
+	"lux.network/cli/pkg/prompts"
+	"lux.network/cli/pkg/utils"
+	"lux.network/cli/pkg/ux"
+	"lux.network/constants"
+	"lux.network/filesystem/perms"
+	luxlog "lux.network/log"
 	"github.com/spf13/cobra"
 	"github.com/spf13/viper"
 )
@@ -224,16 +224,16 @@ For detailed command help, use: lux <command> --help`,
 	// add zk command (ceremony, prove, verify, SRS)
 	rootCmd.AddCommand(zkcmd.NewCmd(app))
 
-	// add ai command (chat, agents, models) — from github.com/luxfi/ai/cli
+	// add ai command (chat, agents, models) — from lux.network/ai/cli
 	rootCmd.AddCommand(aicli.NewCmd())
 
-	// add tui command (interactive terminal UI) — from github.com/luxfi/tui/cli
+	// add tui command (interactive terminal UI) — from lux.network/tui/cli
 	rootCmd.AddCommand(tuicli.NewCmd())
 
-	// add fhe command (fully homomorphic encryption) — from github.com/luxfi/fhe/cli
+	// add fhe command (fully homomorphic encryption) — from lux.network/fhe/cli
 	rootCmd.AddCommand(fhecli.NewCmd())
 
-	// add rt command (Corona threshold signing) — from github.com/luxfi/corona/cli
+	// add rt command (Corona threshold signing) — from lux.network/corona/cli
 	rootCmd.AddCommand(rtcli.NewCmd())
 
 	// add rpc command for direct RPC calls
@@ -477,7 +477,7 @@ func setupLogging(baseDir string) (luxlog.Logger, error) {
 	config.MaxAge = constants.RetainOldFiles
 
 	// Register ux package as internal so caller tracking shows actual source, not the wrapper
-	luxlog.RegisterInternalPackages("github.com/luxfi/cli/pkg/ux")
+	luxlog.RegisterInternalPackages("lux.network/cli/pkg/ux")
 
 	factory := luxlog.NewFactoryWithConfig(config)
 	log, err := factory.Make("lux")

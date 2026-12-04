@@ -9,13 +9,13 @@ import (
 	"os"
 	"path/filepath"
 
-	"github.com/luxfi/cli/pkg/config"
-	"github.com/luxfi/cli/pkg/prompts"
-	"github.com/luxfi/cli/pkg/types"
-	"github.com/luxfi/constants"
-	luxlog "github.com/luxfi/log"
-	sdkapp "github.com/luxfi/sdk/application"
-	sdkprompts "github.com/luxfi/sdk/prompts"
+	"lux.network/cli/pkg/config"
+	"lux.network/cli/pkg/prompts"
+	"lux.network/cli/pkg/types"
+	"lux.network/constants"
+	luxlog "lux.network/log"
+	sdkapp "lux.network/sdk/application"
+	sdkprompts "lux.network/sdk/prompts"
 )
 
 const (

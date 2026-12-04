@@ -3,7 +3,7 @@
 
 package contract
 
-import "github.com/luxfi/crypto"
+import "lux.network/crypto"
 
 // GetContractOwner gets owner for https://docs.openzeppelin.com/contracts/2.x/api/ownership#Ownable-owner contracts
 func GetContractOwner(

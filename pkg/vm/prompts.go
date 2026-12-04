@@ -4,9 +4,9 @@
 package vm
 
 import (
-	"github.com/luxfi/cli/pkg/application"
-	"github.com/luxfi/cli/pkg/statemachine"
-	"github.com/luxfi/sdk/models"
+	"lux.network/cli/pkg/application"
+	"lux.network/cli/pkg/statemachine"
+	"lux.network/sdk/models"
 )
 
 // AllocationEntry represents an allocation entry in genesis

@@ -11,17 +11,17 @@ import (
 	"math/big"
 	"os"
 
-	"github.com/luxfi/cli/pkg/application"
-	"github.com/luxfi/cli/pkg/statemachine"
-	"github.com/luxfi/cli/pkg/ux"
-	"github.com/luxfi/constants"
-	"github.com/luxfi/crypto"
-	"github.com/luxfi/evm/core"
-	"github.com/luxfi/evm/params"
-	"github.com/luxfi/evm/precompile/contracts/txallowlist"
-	"github.com/luxfi/geth/common"
-	"github.com/luxfi/geth/core/types"
-	"github.com/luxfi/sdk/models"
+	"lux.network/cli/pkg/application"
+	"lux.network/cli/pkg/statemachine"
+	"lux.network/cli/pkg/ux"
+	"lux.network/constants"
+	"lux.network/crypto"
+	"lux.network/evm/core"
+	"lux.network/evm/params"
+	"lux.network/evm/precompile/contracts/txallowlist"
+	"lux.network/geth/common"
+	"lux.network/geth/core/types"
+	"lux.network/sdk/models"
 )
 
 func CreateEvmConfig(app *application.Lux, chainName string, genesisPath string, evmVersion string) ([]byte, *models.Sidecar, error) {

@@ -15,12 +15,12 @@ import (
 	"strings"
 	"time"
 
-	"github.com/luxfi/address"
-	"github.com/luxfi/cli/pkg/ux"
-	"github.com/luxfi/constants"
-	"github.com/luxfi/geth/common"
-	"github.com/luxfi/ids"
-	"github.com/luxfi/sdk/models"
+	"lux.network/address"
+	"lux.network/cli/pkg/ux"
+	"lux.network/constants"
+	"lux.network/geth/common"
+	"lux.network/ids"
+	"lux.network/sdk/models"
 )
 
 func validateEmail(input string) error {

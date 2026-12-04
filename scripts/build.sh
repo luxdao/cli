@@ -24,4 +24,4 @@ if [ "$CGO_ENABLED" != "0" ]; then
     export CGO_LDFLAGS="-Wl,-no_warn_duplicate_libraries"
 fi
 
-go build -v -ldflags="-X 'github.com/luxfi/cli/cmd.Version=$VERSION' -X github.com/luxfi/cli/pkg/utils.telemetryToken=$TELEMETRY_TOKEN" -o bin/lux
+go build -v -ldflags="-X 'lux.network/cli/cmd.Version=$VERSION' -X lux.network/cli/pkg/utils.telemetryToken=$TELEMETRY_TOKEN" -o bin/lux

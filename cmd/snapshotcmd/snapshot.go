@@ -8,9 +8,9 @@ import (
 	"strings"
 	"time"
 
-	"github.com/luxfi/cli/pkg/application"
-	"github.com/luxfi/cli/pkg/snapshot"
-	"github.com/luxfi/cli/pkg/ux"
+	"lux.network/cli/pkg/application"
+	"lux.network/cli/pkg/snapshot"
+	"lux.network/cli/pkg/ux"
 	"github.com/spf13/cobra"
 )
 

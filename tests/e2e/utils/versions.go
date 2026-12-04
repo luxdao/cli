@@ -10,12 +10,12 @@ import (
 	"strconv"
 	"sync"
 
-	"github.com/luxfi/cli/pkg/application"
-	"github.com/luxfi/cli/pkg/binutils"
-	"github.com/luxfi/cli/pkg/vm"
-	"github.com/luxfi/constants"
-	luxlog "github.com/luxfi/log"
-	"github.com/luxfi/sdk/models"
+	"lux.network/cli/pkg/application"
+	"lux.network/cli/pkg/binutils"
+	"lux.network/cli/pkg/vm"
+	"lux.network/constants"
+	luxlog "lux.network/log"
+	"lux.network/sdk/models"
 	"golang.org/x/mod/semver"
 )
 

@@ -7,11 +7,11 @@ import (
 	"encoding/json"
 	"math/big"
 
-	"github.com/luxfi/cli/pkg/application"
-	"github.com/luxfi/cli/pkg/binutils"
-	"github.com/luxfi/cli/pkg/statemachine"
-	"github.com/luxfi/cli/pkg/ux"
-	"github.com/luxfi/sdk/models"
+	"lux.network/cli/pkg/application"
+	"lux.network/cli/pkg/binutils"
+	"lux.network/cli/pkg/statemachine"
+	"lux.network/cli/pkg/ux"
+	"lux.network/sdk/models"
 )
 
 const (

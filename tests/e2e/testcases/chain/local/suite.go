@@ -11,11 +11,11 @@ import (
 	"strings"
 	"time"
 
-	"github.com/luxfi/cli/tests/e2e/commands"
-	"github.com/luxfi/cli/tests/e2e/utils"
-	"github.com/luxfi/constants"
-	"github.com/luxfi/geth/common"
-	"github.com/luxfi/geth/ethclient"
+	"lux.network/cli/tests/e2e/commands"
+	"lux.network/cli/tests/e2e/utils"
+	"lux.network/constants"
+	"lux.network/geth/common"
+	"lux.network/geth/ethclient"
 	ginkgo "github.com/onsi/ginkgo/v2"
 	"github.com/onsi/gomega"
 )

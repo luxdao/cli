@@ -10,7 +10,7 @@ import (
 	"net/http"
 	"os"
 
-	"github.com/luxfi/constants"
+	"lux.network/constants"
 	"golang.org/x/mod/semver"
 )
 

@@ -7,9 +7,9 @@ import (
 	"errors"
 	"testing"
 
-	"github.com/luxfi/cli/internal/mocks"
-	"github.com/luxfi/cli/pkg/prompts"
-	"github.com/luxfi/crypto"
+	"lux.network/cli/internal/mocks"
+	"lux.network/cli/pkg/prompts"
+	"lux.network/crypto"
 	"github.com/stretchr/testify/mock"
 	"github.com/stretchr/testify/require"
 )

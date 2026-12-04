@@ -4,8 +4,8 @@
 package networkcmd
 
 import (
-	"github.com/luxfi/cli/pkg/application"
-	"github.com/luxfi/cli/pkg/cobrautils"
+	"lux.network/cli/pkg/application"
+	"lux.network/cli/pkg/cobrautils"
 	"github.com/spf13/cobra"
 )
 

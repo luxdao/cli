@@ -11,9 +11,9 @@ import (
 	"path/filepath"
 	"runtime"
 
-	"github.com/luxfi/constants"
-	"github.com/luxfi/filesystem/perms"
-	luxlog "github.com/luxfi/log"
+	"lux.network/constants"
+	"lux.network/filesystem/perms"
+	luxlog "lux.network/log"
 	"go.uber.org/zap"
 )
 
@@ -37,7 +37,7 @@ func DownloadReleaseVersion(
 	switch goos {
 	case "linux":
 		downloadURL = fmt.Sprintf(
-			"https://github.com/luxfi/%s/releases/download/%s/%s_%s_linux_%s.tar.gz",
+			"https://github.com/luxdao/%s/releases/download/%s/%s_%s_linux_%s.tar.gz",
 			repo,
 			version,
 			repo,
@@ -47,7 +47,7 @@ func DownloadReleaseVersion(
 		ext = "tar.gz"
 	case "darwin":
 		downloadURL = fmt.Sprintf(
-			"https://github.com/luxfi/%s/releases/download/%s/%s_%s_darwin_%s.tar.gz",
+			"https://github.com/luxdao/%s/releases/download/%s/%s_%s_darwin_%s.tar.gz",
 			repo,
 			version,
 			repo,

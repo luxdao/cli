@@ -6,9 +6,9 @@ package version
 import (
 	"testing"
 
-	"github.com/luxfi/cli/internal/mocks"
-	"github.com/luxfi/cli/pkg/application"
-	"github.com/luxfi/constants"
+	"lux.network/cli/internal/mocks"
+	"lux.network/cli/pkg/application"
+	"lux.network/constants"
 	"github.com/stretchr/testify/mock"
 	"github.com/stretchr/testify/require"
 )

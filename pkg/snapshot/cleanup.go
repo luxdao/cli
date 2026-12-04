@@ -11,7 +11,7 @@ import (
 	"strings"
 	"time"
 
-	"github.com/luxfi/cli/pkg/ux"
+	"lux.network/cli/pkg/ux"
 )
 
 // CleanupConfig configures cleanup behavior

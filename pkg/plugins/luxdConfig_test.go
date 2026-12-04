@@ -10,12 +10,12 @@ import (
 	"path/filepath"
 	"testing"
 
-	"github.com/luxfi/cli/internal/testutils"
-	"github.com/luxfi/cli/pkg/ux"
-	"github.com/luxfi/constants"
-	"github.com/luxfi/sdk/models"
+	"lux.network/cli/internal/testutils"
+	"lux.network/cli/pkg/ux"
+	"lux.network/constants"
+	"lux.network/sdk/models"
 
-	luxlog "github.com/luxfi/log"
+	luxlog "lux.network/log"
 	"github.com/stretchr/testify/require"
 )
 

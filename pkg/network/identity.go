@@ -15,7 +15,7 @@ import (
 	"syscall"
 	"time"
 
-	"github.com/luxfi/cli/pkg/route"
+	"lux.network/cli/pkg/route"
 )
 
 // Probe asks the local node at p.HTTPPort what its NetworkID is.

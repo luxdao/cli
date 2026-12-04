@@ -13,11 +13,11 @@ import (
 	"regexp"
 	"time"
 
-	"github.com/luxfi/cli/pkg/utils"
-	"github.com/luxfi/cli/tests/e2e/commands"
-	e2eUtils "github.com/luxfi/cli/tests/e2e/utils"
-	"github.com/luxfi/constants"
-	"github.com/luxfi/sdk/models"
+	"lux.network/cli/pkg/utils"
+	"lux.network/cli/tests/e2e/commands"
+	e2eUtils "lux.network/cli/tests/e2e/utils"
+	"lux.network/constants"
+	"lux.network/sdk/models"
 	ginkgo "github.com/onsi/ginkgo/v2"
 	"github.com/onsi/gomega"
 )

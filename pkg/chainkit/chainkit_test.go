@@ -9,7 +9,7 @@ import (
 	"strings"
 	"testing"
 
-	"github.com/luxfi/cli/pkg/route"
+	"lux.network/cli/pkg/route"
 )
 
 func writeTempChainYAML(t *testing.T, content string) string {
@@ -99,8 +99,8 @@ func TestLoadDefaults(t *testing.T) {
 	if cfg.Deploy.IngressClass != "hanzo" {
 		t.Errorf("ingressClass default = %q, want %q", cfg.Deploy.IngressClass, "hanzo")
 	}
-	if cfg.Services.Node.Image != "ghcr.io/luxfi/node" {
-		t.Errorf("node.image default = %q, want ghcr.io/luxfi/node", cfg.Services.Node.Image)
+	if cfg.Services.Node.Image != "oci.hanzo.ai/luxdao/node" {
+		t.Errorf("node.image default = %q, want oci.hanzo.ai/luxdao/node", cfg.Services.Node.Image)
 	}
 	if cfg.Services.Indexer.Replicas != 1 {
 		t.Errorf("indexer.replicas default = %d, want 1", cfg.Services.Indexer.Replicas)

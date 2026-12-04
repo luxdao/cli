@@ -11,16 +11,16 @@ import (
 	"reflect"
 	"strings"
 
-	"github.com/luxfi/cli/pkg/ux"
-	"github.com/luxfi/crypto"
-	luxcommon "github.com/luxfi/crypto/common"
-	"github.com/luxfi/evm/accounts/abi/bind"
-	"github.com/luxfi/geth/common"
-	"github.com/luxfi/geth/common/hexutil"
-	"github.com/luxfi/geth/core/types"
-	"github.com/luxfi/sdk/evm"
-	sdkUtils "github.com/luxfi/util"
-	luxWarp "github.com/luxfi/warp"
+	"lux.network/cli/pkg/ux"
+	"lux.network/crypto"
+	luxcommon "lux.network/crypto/common"
+	"lux.network/evm/accounts/abi/bind"
+	"lux.network/geth/common"
+	"lux.network/geth/common/hexutil"
+	"lux.network/geth/core/types"
+	"lux.network/sdk/evm"
+	sdkUtils "lux.network/util"
+	luxWarp "lux.network/warp"
 )
 
 var ErrFailedReceiptStatus = fmt.Errorf("failed receipt status")

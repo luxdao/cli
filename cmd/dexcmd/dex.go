@@ -4,7 +4,7 @@
 package dexcmd
 
 import (
-	"github.com/luxfi/cli/pkg/application"
+	"lux.network/cli/pkg/application"
 	"github.com/spf13/cobra"
 )
 

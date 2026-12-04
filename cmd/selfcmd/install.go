@@ -10,9 +10,9 @@ import (
 	"path/filepath"
 	"strings"
 
-	"github.com/luxfi/cli/pkg/binutils"
-	"github.com/luxfi/cli/pkg/ux"
-	"github.com/luxfi/constants"
+	"lux.network/cli/pkg/binutils"
+	"lux.network/cli/pkg/ux"
+	"lux.network/constants"
 	"github.com/spf13/cobra"
 )
 
@@ -88,7 +88,7 @@ func runSelfInstall(_ *cobra.Command, args []string) error {
 	ux.Logger.PrintToUser("Installing Lux CLI %s...", version)
 
 	// Download and install using the install script
-	// curl -sSfL https://raw.githubusercontent.com/luxfi/cli/main/scripts/install.sh | sh -s -- -b <dir> <version>
+	// curl -sSfL https://raw.githubusercontent.com/luxdao/cli/main/scripts/install.sh | sh -s -- -b <dir> <version>
 	downloadCmd := exec.Command("curl", "-sSfL", constants.CliInstallationURL)
 	installCmd := exec.Command("sh", "-s", "--", "-n", "-b", versionDir, version)
 

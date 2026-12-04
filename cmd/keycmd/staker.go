@@ -9,13 +9,13 @@ import (
 	"os"
 	"path/filepath"
 
-	"github.com/luxfi/cli/pkg/cobrautils"
-	"github.com/luxfi/cli/pkg/ux"
-	"github.com/luxfi/crypto/bls/signer/localsigner"
-	"github.com/luxfi/ids"
-	nodecfg "github.com/luxfi/node/config/node"
-	"github.com/luxfi/node/staking"
-	protosigner "github.com/luxfi/proto/p/signer"
+	"lux.network/cli/pkg/cobrautils"
+	"lux.network/cli/pkg/ux"
+	"lux.network/crypto/bls/signer/localsigner"
+	"lux.network/ids"
+	nodecfg "lux.network/node/config/node"
+	"lux.network/node/staking"
+	protosigner "lux.network/proto/p/signer"
 	"github.com/spf13/cobra"
 )
 

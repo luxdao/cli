@@ -4,8 +4,8 @@
 package nodecmd
 
 import (
-	"github.com/luxfi/cli/pkg/application"
-	"github.com/luxfi/cli/pkg/cobrautils"
+	"lux.network/cli/pkg/application"
+	"lux.network/cli/pkg/cobrautils"
 	"github.com/spf13/cobra"
 )
 
@@ -46,7 +46,7 @@ EXAMPLES:
   lux node deploy --testnet --set image.tag=luxd-v1.23.15
 
   # Zero-downtime upgrade (partition-based, per-pod health checks)
-  lux node upgrade --mainnet --image ghcr.io/luxfi/node:v1.23.6
+  lux node upgrade --mainnet --image oci.hanzo.ai/luxdao/node:v1.23.6
 
   # Check status
   lux node status --mainnet

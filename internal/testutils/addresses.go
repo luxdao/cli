@@ -5,7 +5,7 @@
 package testutils
 
 import (
-	"github.com/luxfi/crypto"
+	"lux.network/crypto"
 )
 
 // GenerateEVMAddrs returns `count` test 20-byte EVM-runtime account

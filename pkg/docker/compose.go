@@ -14,10 +14,10 @@ import (
 	"text/template"
 	"time"
 
-	"github.com/luxfi/cli/pkg/utils"
-	"github.com/luxfi/cli/pkg/ux"
-	"github.com/luxfi/constants"
-	"github.com/luxfi/sdk/models"
+	"lux.network/cli/pkg/utils"
+	"lux.network/cli/pkg/ux"
+	"lux.network/constants"
+	"lux.network/sdk/models"
 )
 
 // ComposeInputs contains template variables for docker-compose file generation.

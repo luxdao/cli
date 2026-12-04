@@ -9,7 +9,7 @@ import (
 	"path/filepath"
 	"time"
 
-	"github.com/luxfi/constants"
+	"lux.network/constants"
 	"go.uber.org/zap"
 )
 

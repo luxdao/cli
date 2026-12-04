@@ -13,12 +13,12 @@ import (
 	"strings"
 	"time"
 
-	"github.com/luxfi/cli/pkg/application"
-	"github.com/luxfi/cli/pkg/binutils"
-	"github.com/luxfi/cli/pkg/utils"
-	"github.com/luxfi/cli/pkg/ux"
-	luxconfig "github.com/luxfi/config"
-	"github.com/luxfi/constants"
+	"lux.network/cli/pkg/application"
+	"lux.network/cli/pkg/binutils"
+	"lux.network/cli/pkg/utils"
+	"lux.network/cli/pkg/ux"
+	luxconfig "lux.network/config"
+	"lux.network/constants"
 	"github.com/spf13/cobra"
 )
 
@@ -41,8 +41,8 @@ to ~/.lux/plugins/packages/<org>/<name>/<version>/.
 Package format: <org>/<name> or <org>/<name>@<version>
 
 Examples:
-  lux vm install luxfi/evm           # Install latest
-  lux vm install luxfi/evm@v1.0.0    # Install specific version
+  lux vm install lux.network/evm           # Install latest
+  lux vm install lux.network/evm@v1.0.0    # Install specific version
   lux vm install myuser/myvm         # Install from any org`,
 		Args: cobra.ExactArgs(1),
 		RunE: runInstall,

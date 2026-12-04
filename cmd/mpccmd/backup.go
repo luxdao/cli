@@ -10,9 +10,9 @@ import (
 	"strings"
 	"time"
 
-	"github.com/luxfi/cli/pkg/cloud/storage"
-	"github.com/luxfi/cli/pkg/mpc"
-	"github.com/luxfi/cli/pkg/ux"
+	"lux.network/cli/pkg/cloud/storage"
+	"lux.network/cli/pkg/mpc"
+	"lux.network/cli/pkg/ux"
 	"github.com/spf13/cobra"
 )
 

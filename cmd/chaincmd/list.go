@@ -10,8 +10,8 @@ import (
 	"path/filepath"
 	"strings"
 
-	"github.com/luxfi/constants"
-	"github.com/luxfi/sdk/models"
+	"lux.network/constants"
+	"lux.network/sdk/models"
 	"github.com/olekukonko/tablewriter"
 	"github.com/spf13/cobra"
 )

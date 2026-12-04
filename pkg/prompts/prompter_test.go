@@ -9,7 +9,7 @@ import (
 	"testing"
 	"time"
 
-	"github.com/luxfi/ids"
+	"lux.network/ids"
 	"github.com/manifoldco/promptui"
 	"github.com/stretchr/testify/require"
 )

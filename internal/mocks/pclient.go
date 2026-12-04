@@ -6,9 +6,9 @@ package mocks
 import (
 	"context"
 
-	"github.com/luxfi/ids"
-	"github.com/luxfi/rpc"
-	"github.com/luxfi/sdk/platformvm"
+	"lux.network/ids"
+	"lux.network/rpc"
+	"lux.network/sdk/platformvm"
 	"github.com/stretchr/testify/mock"
 )
 

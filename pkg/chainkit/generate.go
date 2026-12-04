@@ -11,7 +11,7 @@ import (
 	"strings"
 	"text/template"
 
-	"github.com/luxfi/cli/pkg/route"
+	"lux.network/cli/pkg/route"
 )
 
 // GenerateResult holds all generated manifests for a network.

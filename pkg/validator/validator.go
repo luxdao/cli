@@ -7,15 +7,15 @@ import (
 	"encoding/json"
 	"fmt"
 
-	"github.com/luxfi/ids"
-	"github.com/luxfi/rpc"
-	"github.com/luxfi/sdk/contract"
-	"github.com/luxfi/sdk/models"
-	"github.com/luxfi/sdk/platformvm"
-	"github.com/luxfi/util"
-	luxdjson "github.com/luxfi/util/json"
+	"lux.network/ids"
+	"lux.network/rpc"
+	"lux.network/sdk/contract"
+	"lux.network/sdk/models"
+	"lux.network/sdk/platformvm"
+	"lux.network/util"
+	luxdjson "lux.network/util/json"
 
-	"github.com/luxfi/crypto"
+	"lux.network/crypto"
 )
 
 type ValidatorKind int64

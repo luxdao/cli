@@ -7,7 +7,7 @@ import (
 	"io"
 	"os"
 
-	"github.com/luxfi/constants"
+	"lux.network/constants"
 )
 
 // CopyFile copies a file from src to dest.

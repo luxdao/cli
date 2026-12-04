@@ -8,8 +8,8 @@ import (
 
 	"github.com/spf13/pflag"
 
-	"github.com/luxfi/constants"
-	"github.com/luxfi/log/level"
+	"lux.network/constants"
+	"lux.network/log/level"
 	"github.com/spf13/cobra"
 )
 

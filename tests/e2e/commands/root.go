@@ -6,7 +6,7 @@ package commands
 import (
 	"os/exec"
 
-	"github.com/luxfi/constants"
+	"lux.network/constants"
 	"github.com/onsi/gomega"
 )
 

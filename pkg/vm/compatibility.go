@@ -8,10 +8,10 @@ import (
 	"errors"
 	"strconv"
 
-	"github.com/luxfi/cli/pkg/application"
-	"github.com/luxfi/cli/pkg/binutils"
-	"github.com/luxfi/constants"
-	"github.com/luxfi/sdk/models"
+	"lux.network/cli/pkg/application"
+	"lux.network/cli/pkg/binutils"
+	"lux.network/constants"
+	"lux.network/sdk/models"
 	"golang.org/x/mod/semver"
 )
 

@@ -5,9 +5,9 @@ import (
 	"fmt"
 	"testing"
 	
-	"github.com/luxfi/crypto/secp256k1"
-	"github.com/luxfi/cli/pkg/key"
-	"github.com/luxfi/address"
+	"lux.network/crypto/secp256k1"
+	"lux.network/cli/pkg/key"
+	"lux.network/address"
 )
 
 func TestFee0Address(t *testing.T) {

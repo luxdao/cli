@@ -6,7 +6,7 @@ package upgradecmd
 import (
 	"math/big"
 
-	"github.com/luxfi/evm/commontype"
+	"lux.network/evm/commontype"
 )
 
 const (

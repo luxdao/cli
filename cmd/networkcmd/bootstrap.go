@@ -12,7 +12,7 @@ import (
 	"sync"
 	"time"
 
-	"github.com/luxfi/cli/pkg/ux"
+	"lux.network/cli/pkg/ux"
 	"github.com/spf13/cobra"
 )
 
@@ -46,7 +46,7 @@ func bootstrapNetwork(cmd *cobra.Command, args []string) error {
 		// Use raw.githubusercontent.com for direct file access if it were a public repo
 		// Or a configured S3 bucket / CDN
 		// Placeholder for now
-		baseURL = "https://raw.githubusercontent.com/luxfi/state/main/snapshots"
+		baseURL = "https://raw.githubusercontent.com/luxdao/state/main/snapshots"
 	}
 
 	snapshotName, _ := cmd.Flags().GetString("snapshot-name")

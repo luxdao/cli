@@ -11,15 +11,15 @@ import (
 	"path/filepath"
 	"strconv"
 
-	"github.com/luxfi/cli/pkg/chain"
-	"github.com/luxfi/cli/pkg/ux"
+	"lux.network/cli/pkg/chain"
+	"lux.network/cli/pkg/ux"
 
 	"golang.org/x/mod/semver"
 
-	"github.com/luxfi/sdk/models"
+	"lux.network/sdk/models"
 
-	"github.com/luxfi/cli/pkg/application"
-	"github.com/luxfi/constants"
+	"lux.network/cli/pkg/application"
+	"lux.network/constants"
 )
 
 var ErrNoLuxdVersion = errors.New("unable to find a compatible luxd version")
@@ -82,7 +82,7 @@ func GetLatestCLISupportedDependencyVersion(app *application.Lux, dependencyName
 	switch dependencyName {
 	case constants.LuxdRepoName:
 		// if the user is using RPC that is lower than the latest RPC supported by CLI, user will get latest Luxd version for that RPC
-		// based on "https://raw.githubusercontent.com/luxfi/luxd/master/version/compatibility.json"
+		// based on "https://raw.githubusercontent.com/luxdao/luxd/master/version/compatibility.json"
 		if rpcVersion != nil && parsedDependency.RPC > *rpcVersion {
 			return GetLatestLuxdByProtocolVersion(
 				app,

@@ -74,7 +74,7 @@ export default function Home() {
                 Get Started
               </Link>
               <Link
-                href="https://github.com/luxfi/cli"
+                href="https://github.com/luxdao/cli"
                 className="rounded-lg px-5 py-2.5 text-sm font-semibold text-fd-foreground ring-1 ring-fd-border hover:bg-fd-muted transition-colors"
               >
                 GitHub →
@@ -95,7 +95,7 @@ export default function Home() {
               </div>
               <pre className="p-4 text-sm overflow-x-auto">
                 <code className="text-fd-foreground">{`# Install via script
-curl -sSfL https://raw.githubusercontent.com/luxfi/cli/main/scripts/install.sh | sh
+curl -sSfL https://raw.githubusercontent.com/luxdao/cli/main/scripts/install.sh | sh
 
 # Add to PATH
 export PATH=$PATH:~/.lux/bin
@@ -170,7 +170,7 @@ lux --version`}</code>
               © 2025 Lux Industries Inc. MIT License.
             </p>
             <div className="flex gap-6">
-              <Link href="https://github.com/luxfi/cli" className="text-sm text-fd-muted-foreground hover:text-fd-foreground">
+              <Link href="https://github.com/luxdao/cli" className="text-sm text-fd-muted-foreground hover:text-fd-foreground">
                 GitHub
               </Link>
               <Link href="https://discord.gg/lux" className="text-sm text-fd-muted-foreground hover:text-fd-foreground">

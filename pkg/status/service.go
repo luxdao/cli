@@ -18,8 +18,8 @@ import (
 	"sync"
 	"time"
 
-	"github.com/luxfi/cli/pkg/route"
-	"github.com/luxfi/constants"
+	"lux.network/cli/pkg/route"
+	"lux.network/constants"
 	"golang.org/x/sync/errgroup"
 	"golang.org/x/sync/semaphore"
 )

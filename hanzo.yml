@@ -1,9 +1,9 @@
-# Hanzo CI/CD for luxfi/cli: .github/workflows/cicd.yml imports hanzoai/ci,
+# Hanzo CI/CD for lux.network/cli: .github/workflows/cicd.yml imports hanzoai/ci,
 # which reads this file. The build door builds each image, one BuildKit Job
 # per platform.
 images:
   - name: cli
     context: .
     dockerfile: Dockerfile
-    repo: ghcr.io/luxfi/cli
+    repo: oci.hanzo.ai/luxdao/cli
     platforms: [linux/amd64]

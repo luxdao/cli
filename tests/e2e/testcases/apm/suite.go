@@ -6,8 +6,8 @@ package lpm
 import (
 	"fmt"
 
-	"github.com/luxfi/cli/tests/e2e/commands"
-	"github.com/luxfi/cli/tests/e2e/utils"
+	"lux.network/cli/tests/e2e/commands"
+	"lux.network/cli/tests/e2e/utils"
 	ginkgo "github.com/onsi/ginkgo/v2"
 	"github.com/onsi/gomega"
 )
@@ -18,14 +18,14 @@ const (
 	vmid1  = "srEXiWaHuhNyGwPUi444Tu47ZEDwxTWrbQiuD7FmgSAQ6X7Dy"
 	vmid2  = "sqja3uK17MJxfC7AN8nGadBw9JK5BcrsNwNynsqP5Gih8M5Bm"
 
-	testRepo = "https://github.com/luxfi/test-chain-configs"
+	testRepo = "https://github.com/luxdao/test-chain-configs"
 )
 
 var _ = ginkgo.Describe("[LPM]", func() {
 	ginkgo.BeforeEach(func() {
 		// Clean up any existing LPM installations and repositories before each test
 		// This ensures a clean state for each test run
-		// See issue: https://github.com/luxfi/cli/issues/244
+		// See issue: https://github.com/luxdao/cli/issues/244
 		utils.RemoveLPMRepo()
 	})
 
@@ -48,7 +48,7 @@ var _ = ginkgo.Describe("[LPM]", func() {
 
 	ginkgo.It("can import from lux-core", func() {
 		ginkgo.Skip("Pending implementation of lux-core import functionality")
-		repo := "luxfi/plugins-core"
+		repo := "lux.network/plugins-core"
 		commands.ImportChainConfig(repo, chain1)
 	})
 

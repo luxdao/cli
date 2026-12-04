@@ -13,8 +13,8 @@ import (
 	git "github.com/go-git/go-git/v5"
 	"github.com/go-git/go-git/v5/config"
 	"github.com/go-git/go-git/v5/plumbing/object"
-	"github.com/luxfi/cli/pkg/ux"
-	"github.com/luxfi/constants"
+	"lux.network/cli/pkg/ux"
+	"lux.network/constants"
 )
 
 // Publisher defines the interface for publishing chain and VM configurations to a git repository.

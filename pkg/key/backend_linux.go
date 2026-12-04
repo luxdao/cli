@@ -19,7 +19,7 @@ import (
 	"sync"
 	"time"
 
-	"github.com/luxfi/crypto/secp256k1"
+	"lux.network/crypto/secp256k1"
 )
 
 // SecretServiceBackend uses Linux Secret Service API (GNOME Keyring, KWallet)

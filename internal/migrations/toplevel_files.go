@@ -10,8 +10,8 @@ import (
 	"path/filepath"
 	"strings"
 
-	"github.com/luxfi/cli/pkg/application"
-	"github.com/luxfi/constants"
+	"lux.network/cli/pkg/application"
+	"lux.network/constants"
 )
 
 // Up to version 1.0.0 the sidecar and genesis files were stored at

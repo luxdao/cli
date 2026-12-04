@@ -13,9 +13,9 @@ import (
 	"strings"
 	"text/template"
 
-	"github.com/luxfi/cli/pkg/utils"
-	"github.com/luxfi/constants"
-	"github.com/luxfi/net"
+	"lux.network/cli/pkg/utils"
+	"lux.network/constants"
+	"lux.network/net"
 )
 
 type configInputs struct {

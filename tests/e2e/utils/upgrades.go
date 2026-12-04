@@ -9,9 +9,9 @@ import (
 	"errors"
 	"fmt"
 
-	"github.com/luxfi/constants"
-	"github.com/luxfi/evm/params/extras"
-	"github.com/luxfi/evm/rpc"
+	"lux.network/constants"
+	"lux.network/evm/params/extras"
+	"lux.network/evm/rpc"
 	"github.com/onsi/gomega"
 )
 

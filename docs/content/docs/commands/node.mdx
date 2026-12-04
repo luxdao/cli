@@ -635,7 +635,7 @@ FROM alpine:latest
 RUN apk add --no-cache curl bash
 
 # Install node
-RUN curl -sSfL https://raw.githubusercontent.com/luxfi/node/main/scripts/install.sh | sh
+RUN curl -sSfL https://raw.githubusercontent.com/luxdao/node/main/scripts/install.sh | sh
 
 # Configure
 COPY node.json /root/.luxd/configs/node.json
@@ -660,7 +660,7 @@ spec:
     spec:
       containers:
       - name: luxd
-        image: luxfi/node:latest
+        image: lux.network/node:latest
         ports:
         - containerPort: 9630
           name: api

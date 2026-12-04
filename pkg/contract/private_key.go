@@ -6,10 +6,10 @@ package contract
 import (
 	"fmt"
 
-	cmdflags "github.com/luxfi/cli/cmd/flags"
-	"github.com/luxfi/cli/pkg/application"
-	"github.com/luxfi/cli/pkg/key"
-	"github.com/luxfi/sdk/models"
+	cmdflags "lux.network/cli/cmd/flags"
+	"lux.network/cli/pkg/application"
+	"lux.network/cli/pkg/key"
+	"lux.network/sdk/models"
 
 	"github.com/spf13/cobra"
 )

@@ -178,7 +178,7 @@ type ServicesSpec struct {
 // NodeServiceSpec configures the validator node fleet.
 type NodeServiceSpec struct {
 	Enabled  bool   `yaml:"enabled" json:"enabled"`
-	Image    string `yaml:"image,omitempty" json:"image,omitempty"` // default: ghcr.io/luxfi/node
+	Image    string `yaml:"image,omitempty" json:"image,omitempty"` // default: oci.hanzo.ai/luxdao/node
 	ImageTag string `yaml:"imageTag,omitempty" json:"imageTag,omitempty"`
 
 	// Storage
@@ -227,7 +227,7 @@ type IndexerServiceSpec struct {
 // ExplorerServiceSpec configures the Blockscout frontend.
 type ExplorerServiceSpec struct {
 	Enabled      bool   `yaml:"enabled" json:"enabled"`
-	Image        string `yaml:"image,omitempty" json:"image,omitempty"` // default: ghcr.io/luxfi/explore
+	Image        string `yaml:"image,omitempty" json:"image,omitempty"` // default: oci.hanzo.ai/luxdao/explore
 	Replicas     int32  `yaml:"replicas,omitempty" json:"replicas,omitempty"`
 	IngressClass string `yaml:"ingressClass,omitempty" json:"ingressClass,omitempty"` // default: hanzo
 }

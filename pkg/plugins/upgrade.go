@@ -6,11 +6,11 @@ package plugins
 import (
 	"fmt"
 
-	"github.com/luxfi/cli/pkg/application"
-	"github.com/luxfi/cli/pkg/prompts"
-	"github.com/luxfi/cli/pkg/ux"
-	luxlog "github.com/luxfi/log"
-	"github.com/luxfi/sdk/models"
+	"lux.network/cli/pkg/application"
+	"lux.network/cli/pkg/prompts"
+	"lux.network/cli/pkg/ux"
+	luxlog "lux.network/log"
+	"lux.network/sdk/models"
 )
 
 func ManualUpgrade(app *application.Lux, sc models.Sidecar, targetVersion string) error {

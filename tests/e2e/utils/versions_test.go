@@ -12,9 +12,9 @@ import (
 	"strconv"
 	"testing"
 
-	"github.com/luxfi/cli/pkg/application"
-	luxlog "github.com/luxfi/log"
-	"github.com/luxfi/sdk/models"
+	"lux.network/cli/pkg/application"
+	luxlog "lux.network/log"
+	"lux.network/sdk/models"
 	"github.com/stretchr/testify/require"
 	"golang.org/x/mod/semver"
 )

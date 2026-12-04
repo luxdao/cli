@@ -8,10 +8,10 @@ import (
 	"os"
 	"path/filepath"
 
-	"github.com/luxfi/cli/pkg/utils"
-	"github.com/luxfi/cli/pkg/ux"
-	"github.com/luxfi/crypto"
-	"github.com/luxfi/sdk/contract"
+	"lux.network/cli/pkg/utils"
+	"lux.network/cli/pkg/ux"
+	"lux.network/crypto"
+	"lux.network/sdk/contract"
 )
 
 type WarpFeeInfo struct {

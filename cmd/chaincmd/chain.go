@@ -4,9 +4,9 @@
 package chaincmd
 
 import (
-	"github.com/luxfi/cli/cmd/chaincmd/upgradecmd"
-	"github.com/luxfi/cli/pkg/application"
-	"github.com/luxfi/cli/pkg/cobrautils"
+	"lux.network/cli/cmd/chaincmd/upgradecmd"
+	"lux.network/cli/pkg/application"
+	"lux.network/cli/pkg/cobrautils"
 	"github.com/spf13/cobra"
 )
 

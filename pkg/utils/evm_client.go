@@ -9,8 +9,8 @@ import (
 	"math/big"
 	"time"
 
-	"github.com/luxfi/evm/ethclient"
-	"github.com/luxfi/evm/rpc"
+	"lux.network/evm/ethclient"
+	"lux.network/evm/rpc"
 )
 
 // EVMClient wraps the native Lux EVM client

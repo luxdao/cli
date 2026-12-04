@@ -7,10 +7,10 @@ package txutils
 import (
 	"fmt"
 
-	"github.com/luxfi/crypto/secp256k1"
-	"github.com/luxfi/proto/p/txs"
-	"github.com/luxfi/utxo/secp256k1fx"
-	"github.com/luxfi/vm/components/verify"
+	"lux.network/crypto/secp256k1"
+	"lux.network/proto/p/txs"
+	"lux.network/utxo/secp256k1fx"
+	"lux.network/vm/components/verify"
 )
 
 // GetAuthSigners returns all network/chain auth addresses required to sign a tx.

@@ -4,10 +4,10 @@
 package keychain
 
 import (
-	"github.com/luxfi/ids"
-	"github.com/luxfi/keychain"
-	wallkeychain "github.com/luxfi/keychain"
-	"github.com/luxfi/math/set"
+	"lux.network/ids"
+	"lux.network/keychain"
+	wallkeychain "lux.network/keychain"
+	"lux.network/math/set"
 )
 
 // CryptoToWalletWrapper wraps a crypto keychain to implement wallet keychain interface

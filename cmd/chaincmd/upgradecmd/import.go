@@ -8,9 +8,9 @@ import (
 	"fmt"
 	"os"
 
-	"github.com/luxfi/cli/pkg/cobrautils"
-	"github.com/luxfi/cli/pkg/prompts"
-	"github.com/luxfi/cli/pkg/ux"
+	"lux.network/cli/pkg/cobrautils"
+	"lux.network/cli/pkg/prompts"
+	"lux.network/cli/pkg/ux"
 	"github.com/spf13/cobra"
 )
 

@@ -16,12 +16,12 @@ import (
 	"os"
 	"path/filepath"
 
-	"github.com/luxfi/constants"
-	"github.com/luxfi/crypto/bls"
-	"github.com/luxfi/crypto/bls/signer/localsigner"
-	"github.com/luxfi/crypto/mldsa"
-	"github.com/luxfi/crypto/secp256k1"
-	bip39 "github.com/luxfi/go-bip39"
+	"lux.network/constants"
+	"lux.network/crypto/bls"
+	"lux.network/crypto/bls/signer/localsigner"
+	"lux.network/crypto/mldsa"
+	"lux.network/crypto/secp256k1"
+	bip39 "lux.network/go-bip39"
 	"golang.org/x/crypto/hkdf"
 )
 

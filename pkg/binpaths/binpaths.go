@@ -10,7 +10,7 @@ import (
 	"os/exec"
 	"path/filepath"
 
-	"github.com/luxfi/constants"
+	"lux.network/constants"
 	"github.com/spf13/viper"
 )
 

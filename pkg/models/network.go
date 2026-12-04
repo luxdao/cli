@@ -10,8 +10,8 @@ import (
 	"os"
 	"time"
 
-	"github.com/luxfi/cli/pkg/route"
-	"github.com/luxfi/constants"
+	"lux.network/cli/pkg/route"
+	"lux.network/constants"
 )
 
 // Network represents a blockchain network type.

@@ -6,7 +6,7 @@ package l1cmd
 import (
 	"fmt"
 
-	"github.com/luxfi/cli/pkg/application"
+	"lux.network/cli/pkg/application"
 	"github.com/spf13/cobra"
 )
 

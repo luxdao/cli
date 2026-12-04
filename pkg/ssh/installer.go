@@ -7,8 +7,8 @@ package ssh
 import (
 	"strings"
 
-	"github.com/luxfi/constants"
-	"github.com/luxfi/sdk/models"
+	"lux.network/constants"
+	"lux.network/sdk/models"
 )
 
 // HostInstaller handles installation operations on remote hosts.

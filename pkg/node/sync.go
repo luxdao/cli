@@ -9,14 +9,14 @@ import (
 	"fmt"
 	"sync"
 
-	"github.com/luxfi/cli/pkg/ansible"
-	"github.com/luxfi/cli/pkg/application"
-	"github.com/luxfi/cli/pkg/chain"
-	"github.com/luxfi/cli/pkg/ssh"
-	"github.com/luxfi/cli/pkg/utils"
-	"github.com/luxfi/cli/pkg/ux"
-	"github.com/luxfi/math/set"
-	"github.com/luxfi/sdk/models"
+	"lux.network/cli/pkg/ansible"
+	"lux.network/cli/pkg/application"
+	"lux.network/cli/pkg/chain"
+	"lux.network/cli/pkg/ssh"
+	"lux.network/cli/pkg/utils"
+	"lux.network/cli/pkg/ux"
+	"lux.network/math/set"
+	"lux.network/sdk/models"
 )
 
 func SyncChain(app *application.Lux, clusterName, blockchainName string, avoidChecks bool, chainAliases []string) error {

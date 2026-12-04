@@ -8,11 +8,11 @@ import (
 	"path/filepath"
 	"testing"
 
-	"github.com/luxfi/crypto/bls/signer/localsigner"
-	"github.com/luxfi/ids"
-	nodecfg "github.com/luxfi/node/config/node"
-	"github.com/luxfi/node/staking"
-	protosigner "github.com/luxfi/proto/p/signer"
+	"lux.network/crypto/bls/signer/localsigner"
+	"lux.network/ids"
+	nodecfg "lux.network/node/config/node"
+	"lux.network/node/staking"
+	protosigner "lux.network/proto/p/signer"
 )
 
 // The NodeID this command prints is what an operator registers on chain, and

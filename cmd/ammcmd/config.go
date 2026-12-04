@@ -4,8 +4,8 @@
 package ammcmd
 
 import (
-	"github.com/luxfi/cli/pkg/route"
-	"github.com/luxfi/geth/common"
+	"lux.network/cli/pkg/route"
+	"lux.network/geth/common"
 )
 
 // NetworkConfig holds AMM contract addresses for a specific network

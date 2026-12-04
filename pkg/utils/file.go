@@ -9,8 +9,8 @@ import (
 	"path/filepath"
 	"strings"
 
-	"github.com/luxfi/constants"
-	luxlog "github.com/luxfi/log"
+	"lux.network/constants"
+	luxlog "lux.network/log"
 
 	"go.uber.org/zap"
 	"golang.org/x/mod/modfile"

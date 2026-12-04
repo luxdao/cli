@@ -7,8 +7,8 @@ import (
 	"fmt"
 	"os"
 
-	"github.com/luxfi/formatting"
-	"github.com/luxfi/proto/p/txs"
+	"lux.network/formatting"
+	"lux.network/proto/p/txs"
 )
 
 // SaveToDisk saves a given tx to the specified path.

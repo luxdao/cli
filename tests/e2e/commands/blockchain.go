@@ -7,7 +7,7 @@ import (
 	"fmt"
 	"os/exec"
 
-	"github.com/luxfi/cli/tests/e2e/utils"
+	"lux.network/cli/tests/e2e/utils"
 	"github.com/onsi/gomega"
 )
 

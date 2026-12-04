@@ -9,20 +9,20 @@ import (
 	"path/filepath"
 	"strings"
 
-	"github.com/luxfi/cli/pkg/dependencies"
+	"lux.network/cli/pkg/dependencies"
 
-	apiinfo "github.com/luxfi/api/info"
-	"github.com/luxfi/cli/pkg/application"
-	"github.com/luxfi/cli/pkg/localnet"
-	"github.com/luxfi/cli/pkg/utils"
-	"github.com/luxfi/cli/pkg/ux"
-	"github.com/luxfi/config"
-	"github.com/luxfi/constants"
-	"github.com/luxfi/ids"
-	luxlog "github.com/luxfi/log"
-	sdkinfo "github.com/luxfi/sdk/info"
-	"github.com/luxfi/sdk/models"
-	"github.com/luxfi/sdk/platformvm"
+	apiinfo "lux.network/api/info"
+	"lux.network/cli/pkg/application"
+	"lux.network/cli/pkg/localnet"
+	"lux.network/cli/pkg/utils"
+	"lux.network/cli/pkg/ux"
+	"lux.network/config"
+	"lux.network/constants"
+	"lux.network/ids"
+	luxlog "lux.network/log"
+	sdkinfo "lux.network/sdk/info"
+	"lux.network/sdk/models"
+	"lux.network/sdk/platformvm"
 )
 
 func setupLuxd(

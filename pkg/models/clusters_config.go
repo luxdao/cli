@@ -7,7 +7,7 @@ package models
 import (
 	"slices"
 
-	"github.com/luxfi/constants"
+	"lux.network/constants"
 )
 
 // filter is a helper function to filter slices based on a predicate

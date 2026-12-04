@@ -6,12 +6,12 @@ package vm
 import (
 	"math/big"
 
-	"github.com/luxfi/cli/pkg/application"
-	"github.com/luxfi/cli/pkg/statemachine"
-	"github.com/luxfi/cli/pkg/ux"
-	"github.com/luxfi/evm/commontype"
-	"github.com/luxfi/evm/params"
-	"github.com/luxfi/evm/params/extras"
+	"lux.network/cli/pkg/application"
+	"lux.network/cli/pkg/statemachine"
+	"lux.network/cli/pkg/ux"
+	"lux.network/evm/commontype"
+	"lux.network/evm/params"
+	"lux.network/evm/params/extras"
 )
 
 func GetFeeConfig(config params.ChainConfig, app *application.Lux) (

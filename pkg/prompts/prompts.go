@@ -16,11 +16,11 @@ import (
 	"strings"
 	"time"
 
-	"github.com/luxfi/cli/pkg/ux"
-	"github.com/luxfi/constants"
-	"github.com/luxfi/crypto/common"
-	"github.com/luxfi/ids"
-	"github.com/luxfi/sdk/models"
+	"lux.network/cli/pkg/ux"
+	"lux.network/constants"
+	"lux.network/crypto/common"
+	"lux.network/ids"
+	"lux.network/sdk/models"
 	"github.com/manifoldco/promptui"
 	"golang.org/x/mod/semver"
 )

@@ -12,7 +12,7 @@ import (
 	"strings"
 	"time"
 
-	"github.com/luxfi/config/spec"
+	"lux.network/config/spec"
 	"github.com/spf13/cobra"
 )
 
@@ -33,7 +33,7 @@ Reports:
   - Invalid value types (e.g., "abc" for a duration)
   - Deprecated keys (with replacement hints)
 
-Uses the authoritative flag spec from github.com/luxfi/config/spec,
+Uses the authoritative flag spec from lux.network/config/spec,
 which is generated from the node's source of truth.
 
 Example:

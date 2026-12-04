@@ -7,12 +7,12 @@ import (
 	"fmt"
 	"math/big"
 
-	"github.com/luxfi/cli/pkg/route"
-	"github.com/luxfi/cli/pkg/utils"
-	"github.com/luxfi/constants"
-	"github.com/luxfi/geth/common"
-	"github.com/luxfi/geth/ethclient"
-	"github.com/luxfi/sdk/models"
+	"lux.network/cli/pkg/route"
+	"lux.network/cli/pkg/utils"
+	"lux.network/constants"
+	"lux.network/geth/common"
+	"lux.network/geth/ethclient"
+	"lux.network/sdk/models"
 	"go.uber.org/zap"
 )
 

@@ -21,10 +21,10 @@ Error: Permission denied when installing to /usr/local/bin
 
 ```bash
 # Option 1: Install to user directory
-curl -sSfL https://raw.githubusercontent.com/luxfi/cli/main/scripts/install.sh | sh -s -- --install-dir=$HOME/.lux/bin
+curl -sSfL https://raw.githubusercontent.com/luxdao/cli/main/scripts/install.sh | sh -s -- --install-dir=$HOME/.lux/bin
 
 # Option 2: Use sudo (less recommended)
-curl -sSfL https://raw.githubusercontent.com/luxfi/cli/main/scripts/install.sh | sudo sh
+curl -sSfL https://raw.githubusercontent.com/luxdao/cli/main/scripts/install.sh | sudo sh
 
 # Add to PATH
 echo 'export PATH=$PATH:$HOME/.lux/bin' >> ~/.bashrc
@@ -67,7 +67,7 @@ lux --version
 lux update
 
 # Or reinstall
-curl -sSfL https://raw.githubusercontent.com/luxfi/cli/main/scripts/install.sh | sh
+curl -sSfL https://raw.githubusercontent.com/luxdao/cli/main/scripts/install.sh | sh
 
 # Install specific version
 lux update --version=v1.2.3
@@ -624,7 +624,7 @@ grep -i "consensus\|conflict" ~/.luxd/logs/*.log
 ### Community Support
 
 1. **Discord**: Join the Lux Discord for real-time help
-2. **GitHub Issues**: Report bugs at github.com/luxfi/cli
+2. **GitHub Issues**: Report bugs at lux.network/cli
 3. **Forum**: Detailed discussions at forum.lux.network
 4. **Documentation**: Full docs at docs.lux.network
 

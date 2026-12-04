@@ -12,11 +12,11 @@ import (
 	"regexp"
 	"slices"
 
-	"github.com/luxfi/cli/pkg/ansible"
-	"github.com/luxfi/cli/pkg/ssh"
-	"github.com/luxfi/cli/tests/e2e/commands"
-	"github.com/luxfi/constants"
-	"github.com/luxfi/sdk/models"
+	"lux.network/cli/pkg/ansible"
+	"lux.network/cli/pkg/ssh"
+	"lux.network/cli/tests/e2e/commands"
+	"lux.network/constants"
+	"lux.network/sdk/models"
 	ginkgo "github.com/onsi/ginkgo/v2"
 	"github.com/onsi/gomega"
 )

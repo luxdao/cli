@@ -17,10 +17,10 @@ import (
 	"syscall"
 	"time"
 
-	"github.com/luxfi/cli/pkg/cobrautils"
-	"github.com/luxfi/cli/pkg/route"
-	"github.com/luxfi/cli/pkg/ux"
-	"github.com/luxfi/constants"
+	"lux.network/cli/pkg/cobrautils"
+	"lux.network/cli/pkg/route"
+	"lux.network/cli/pkg/ux"
+	"lux.network/constants"
 	"github.com/spf13/cobra"
 	"gopkg.in/yaml.v3"
 )
@@ -530,7 +530,7 @@ func defaultConfig() *StackConfig {
 		Chains: 1,
 		Apps: []AppEntry{
 			{Name: "luxd", PortBase: 9650, Enabled: true},
-			{Name: "explorer", PortBase: 3001, Enabled: true, Binary: "ghcr.io/luxfi/explorer:local"},
+			{Name: "explorer", PortBase: 3001, Enabled: true, Binary: "oci.hanzo.ai/luxdao/explorer:local"},
 			{Name: "bridge", PortBase: 3002, Enabled: true},
 			{Name: "exchange", PortBase: 3003, Enabled: false},
 			{Name: "safe", PortBase: 3004, Enabled: true},

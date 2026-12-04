@@ -9,11 +9,11 @@ import (
 	"errors"
 	"sort"
 
-	"github.com/luxfi/constants"
-	"github.com/luxfi/ids"
-	"github.com/luxfi/proto/p/txs"
-	lux "github.com/luxfi/utxo"
-	"github.com/luxfi/utxo/secp256k1fx"
+	"lux.network/constants"
+	"lux.network/ids"
+	"lux.network/proto/p/txs"
+	lux "lux.network/utxo"
+	"lux.network/utxo/secp256k1fx"
 )
 
 var (
@@ -95,7 +95,7 @@ func GetHRP(networkID uint32) string {
 	default:
 		// Any other (user-defined) network ID falls back to the
 		// "custom" HRP — addresses look like P-custom1...,
-		// X-custom1... See luxfi/constants.IsCustom for the
+		// X-custom1... See lux.network/constants.IsCustom for the
 		// canonical classification.
 		return constants.CustomHRP
 	}
@@ -132,7 +132,7 @@ func (ins *innerSortTransferableInputsWithSigners) Swap(i, j int) {
 // SortTransferableInputsWithSigners sorts the inputs and signers based on the
 // input's utxo ID.
 //
-// This is based off of (generics?): https://github.com/luxfi/node/blob/224c9fd23d41839201dd0275ac864a845de6e93e/vms/components/lux/transferables.go#L202
+// This is based off of (generics?): https://github.com/luxdao/node/blob/224c9fd23d41839201dd0275ac864a845de6e93e/vms/components/lux/transferables.go#L202
 func SortTransferableInputsWithSigners(ins []*lux.TransferableInput, signers [][]ids.ShortID) {
 	sort.Sort(&innerSortTransferableInputsWithSigners{ins: ins, signers: signers})
 }

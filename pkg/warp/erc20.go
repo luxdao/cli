@@ -4,10 +4,10 @@
 package warp
 
 import (
-	"github.com/luxfi/crypto"
-	"github.com/luxfi/erc20-go/erc20"
-	"github.com/luxfi/geth/common"
-	"github.com/luxfi/geth/ethclient"
+	"lux.network/crypto"
+	"lux.network/erc20-go/erc20"
+	"lux.network/geth/common"
+	"lux.network/geth/ethclient"
 )
 
 func GetTokenParams(endpoint string, tokenAddress crypto.Address) (string, string, uint8, error) {

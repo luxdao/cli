@@ -10,8 +10,8 @@ import (
 	"path/filepath"
 	"strings"
 
-	"github.com/luxfi/cli/pkg/chainkit"
-	"github.com/luxfi/cli/pkg/ux"
+	"lux.network/cli/pkg/chainkit"
+	"lux.network/cli/pkg/ux"
 	"github.com/spf13/cobra"
 )
 

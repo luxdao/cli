@@ -17,7 +17,7 @@ import (
 
 	"github.com/stretchr/testify/require"
 
-	"github.com/luxfi/constants"
+	"lux.network/constants"
 )
 
 // gone is the segment chains used to answer on, and served is the one they
